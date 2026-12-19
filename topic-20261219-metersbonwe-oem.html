@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>梅森深度观察 — 卖近百亿的美邦跌破一元，退守贵州代工能救回谁</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#f4f5f7;color:#1f2937}
+.topbar{position:sticky;top:0;z-index:50;background:#16233b;color:#fff;padding:12px 18px;border-bottom:2px solid #b08d57;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px}
+.badge{background:#b08d57;color:#16233b;padding:3px 8px;border-radius:4px;font-size:12px;font-weight:800}
+.tabs{display:flex;gap:6px;background:rgba(255,255,255,.1);padding:4px;border-radius:8px}
+.tab-btn{border:none;background:transparent;color:#cbd5e1;padding:6px 12px;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer}
+.tab-btn.active{background:#b08d57;color:#16233b}
+.btn{border:none;border-radius:7px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.btn-gold{background:#b08d57;color:#16233b}
+.btn-mini{background:#fff;border:1px solid #d1d5db;color:#374151;padding:3px 9px;border-radius:5px;font-size:12px;cursor:pointer}
+.wrap{max-width:760px;margin:20px auto 60px;padding:0 14px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.meta-row{margin-bottom:12px}
+.meta-row:last-child{margin-bottom:0}
+.meta-hd{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:#b08d57;margin-bottom:4px}
+.stage{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:32px 28px 44px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.hidden{display:none!important}
+.tblock{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 0;border-bottom:1px dashed #e5e7eb}
+.tblock:last-child{border-bottom:none}
+.tbadge{background:#16233b;color:#f6efe2;font-size:12px;font-weight:700;padding:4px 8px;border-radius:6px;border-left:3px solid #b08d57;text-align:center;height:fit-content}
+.prompt-box{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:8px;font-size:13px;line-height:1.75;border-left:4px solid #b08d57}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#16233b;color:#faf7f0;border:1px solid #b08d57;padding:10px 20px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99}
+.toast.show{opacity:1}
+@media(max-width:600px){.stage{padding:20px 16px 32px}.tblock{grid-template-columns:1fr;gap:6px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="badge">梅森深度观察</span><span>公众号一键排版发布台</span></div>
+  <div class="tabs">
+    <button class="tab-btn active" id="tArt" type="button">深度长文（一键排版）</button>
+    <button class="tab-btn" id="tVid" type="button">60秒口播稿+豆包指令</button>
+  </div>
+  <button class="btn btn-gold" id="bCopyWechat" type="button">一键复制排版到公众号</button>
+</header>
+<main class="wrap">
+  <div id="vArt">
+    <section class="card">
+      <div class="meta-row">
+        <div class="meta-hd"><span>公众号标题（已定稿）</span><button class="btn-mini" id="bTitle" type="button">复制标题</button></div>
+        <div id="txtTitle" style="font-size:15px;font-weight:700;color:#16233b">卖近百亿的美邦跌破一元，退守贵州代工能救回谁</div>
+      </div>
+      <div class="meta-row">
+        <div class="meta-hd"><span>公众号摘要</span><button class="btn-mini" id="bSum" type="button">复制摘要</button></div>
+        <div id="txtSum" style="font-size:13px;color:#4b5563;line-height:1.6">12月17日晚美邦发信“主动收束”，上海总部大瘦身、供应链全链条迁往贵州；次日收盘跌停至0.93元，上市18年首破面值。扒开10.6亿采购与10亿加工的5.66%毛差、仅10%的合资持股，看清退市规则与员工供应商消费者的真实防身底线。</div>
+      </div>
+    </section>
+    <div class="stage">
+      <section id="wechat-copy-target" style="font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15.5px;line-height:1.95;color:#2b2f36;letter-spacing:0.8px;word-wrap:break-word;background-color:#ffffff;">
+        <section style="margin:0 0 28px 0;padding-bottom:14px;border-bottom:1px solid #ece7df;">
+          <p style="margin:0 0 6px 0;font-size:12px;color:#b08d57;letter-spacing:2.5px;font-weight:bold;">梅森深度观察</p>
+          <p style="margin:0;font-size:13px;color:#8c95a0;">2026-12-19 · 赛道5 新旧消费与零售商业沉浮 · 深度账本与防身指南</p>
+        </section>
+        <p style="margin:0 0 18px 0;">12月17日晚，美特斯邦威公众号“美邦人”发了封信，标题是《致全体同事的一封信——关于2027转型》。信里没喊口号，只写了四个字：<strong>主动收束</strong>。</p>
+        <p style="margin:0 0 18px 0;">第二天，12月18日下午三点收盘，美邦服饰（002269.SZ）封死跌停，报<strong>0.93元/股</strong>。自2008年上市以来，这是18年来第一次收盘跌破1元面值。当晚，公司挂出终止上市风险提示公告。</p>
+        <p style="margin:0 0 18px 0;">你大概率穿过它的格子衬衫，也在步行街那栋三层大店里避过雨。周杰伦一句“不走寻常路”，把这家温州服装厂捧成了全国5220家店、年卖近百亿的国民巨头。</p>
+        <p style="margin:0 0 26px 0;">今天不聊情怀。翻开全员信和近三份财报公告，三个数字把体面掀开了：员工和供应商结算“逐步兑现”，刚刚签下<strong>10.6亿框架大单</strong>，股价却跌穿1元红线。夹在中间的人，各自该怎么算这笔账？</p>
+        <table style="width:100%;border-collapse:collapse;margin:24px 0 26px 0;background-color:#faf8f4;border-top:2px solid #16233b;border-bottom:1px solid #e6dfd3;"><tr><td style="width:33.3%;padding:16px 8px;text-align:center;border-right:1px solid #ebe5da;vertical-align:top;"><p style="margin:0 0 4px 0;font-size:21px;font-weight:bold;color:#16233b;">99.45亿 → 2.87亿</p><p style="margin:0;font-size:11px;color:#7a828e;line-height:1.5;">2011年全年营收 vs<br/>2026年前三季度营收</p></td><td style="width:33.3%;padding:16px 8px;text-align:center;border-right:1px solid #ebe5da;vertical-align:top;"><p style="margin:0 0 4px 0;font-size:21px;font-weight:bold;color:#b08d57;">0.93元/股</p><p style="margin:0;font-size:11px;color:#7a828e;line-height:1.5;">12月18日收盘价<br/>上市18年首次破面</p></td><td style="width:33.3%;padding:16px 8px;text-align:center;vertical-align:top;"><p style="margin:0 0 4px 0;font-size:21px;font-weight:bold;color:#16233b;">10.6亿 / 10%</p><p style="margin:0;font-size:11px;color:#7a828e;line-height:1.5;">采购框架上限 vs<br/>贵州工厂持股比例</p></td></tr></table>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">01</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">十八年坠落账本：从百亿巨头到净资产只剩1.3亿</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">很多老品牌倒下，外面总爱归咎于大环境不好。难得这次美邦自己在信里认了账，原话很直白：“今年扎进贵州工厂，在供应链里蹲了一整年，终于看清，问题不在外面，在我们自己滞后了。”</p>
+        <p style="margin:0 0 18px 0;">把时间轴拉长，衰落的斜率吓人得很。2008年上市时，美邦总市值一度逼近389亿元，创始人周成建借此坐上浙江首富的椅子。2011年迎来业绩最高点：全年营收<strong>99.45亿元</strong>，归母净利润<strong>12.06亿元</strong>。巅峰时期，全国街头开出<strong>5220家</strong>门店，几乎每个县城的商业街都有一抹黄色招牌。</p>
+        <p style="margin:0 0 18px 0;">转折恰恰埋在最风光的“轻资产模式”里。生产全部外包，开店狂飙猛进，靠拍脑袋提前几个月下订单。一旦ZARA、优衣库贴身肉搏，加上电商价格透明化，压在仓库里的衣服瞬间变成吞噬现金的黑洞。</p>
+        <section style="margin:20px 0 22px 0;padding:18px 20px;background-color:#faf8f4;border-left:3px solid #16233b;"><p style="margin:0 0 8px 0;font-size:14px;font-weight:bold;color:#16233b;">财报里的缩水铁证（2025年报与2026三季报）</p><p style="margin:0;font-size:14.5px;color:#3c424d;line-height:1.85;">2016年女儿胡佳佳接棒后的七年里（至2023年底），有五年亏损，累计亏掉约<strong>32亿元</strong>。2024年1月周成建回归“二次创业”，但船大难掉头：2025年营收跌到<strong>4.50亿元</strong>（同比降33.86%），归母净亏<strong>2.49亿元</strong>，经营现金流净流出<strong>1.70亿元</strong>。到了2026年前三季度，营收只剩<strong>2.87亿元</strong>（同比降12.77%），第三季度单季8010.9万元（降21.63%），归母净亏<strong>8577.46万元</strong>，亏损同比扩大24.34%。</p></section>
+        <p style="margin:0 0 26px 0;">比亏钱更致命的是家底快见底了。截至2026年三季度末，美邦账面总资产17.25亿元，归属于上市公司股东的净资产却只剩<strong>1.30亿元</strong>，较上年末又蒸发了38.13%，资产负债率冲到约<strong>92.5%</strong>。线下门店从巅峰5220家一路砍到2026年中的<strong>575家</strong>，其中自己掌控的直营店只剩32家，其余543家全靠加盟商硬扛。</p>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">02</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">十亿大单算术题：10.6亿采购与10%持股的真相</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">就在12月跌破1元前的三周，11月26日晚，美邦发过一份看起来非常提气的公告。很多人只扫了一眼标题，以为贵州工厂接到了救命神单，品牌马上就要起死回生。</p>
+        <p style="margin:0 0 18px 0;">咱们拿计算器按两下，看看合同结构里到底藏着什么门道。</p>
+        <section style="margin:20px 0 22px 0;padding:16px 18px;background-color:#faf8f4;border-left:3px solid #b08d57;"><p style="margin:0;font-size:15.5px;color:#16233b;font-weight:bold;line-height:1.75;">公告写明：美邦控股孙公司“贵州美邦供应链有限公司”，与北京京东世纪贸易有限公司、上海热风时尚企业发展集团有限公司、ZARA（飒拉）等品牌签下供应链采购框架合同，金额上限合计<strong>10.6亿元</strong>。转头，它又和“贵州美邦新能纺织服装科技有限公司”签了委托加工框架合同，金额上限<strong>10亿元</strong>。</p></section>
+        <p style="margin:0 0 18px 0;">看懂这三层数字的人，背脊会冒一层凉汗。</p>
+        <p style="margin:0 0 18px 0;"><strong>第一层，毛差不到6%。</strong>10.6亿采购进来，10亿发给工厂加工，毛差上限总共<strong>0.6亿元</strong>，仅约5.66%。扣掉品控、物流、账期成本和人工，净利润极薄。而且公告写的是“框架合同金额上限”，不等于保底订单，能兑现多少全看下游卖得动卖不动。</p>
+        <p style="margin:0 0 18px 0;"><strong>第二层，工厂里美邦只占10%。</strong>这家在贵州毕节大方县七家田的“新能纺织”，2026年1月由贵州省纺织产业发展集团、贵州省农业农村现代化发展股权投资基金和美邦上海邦匀三方合资设立。美邦<strong>仅持股10%</strong>，周成建兼任总经理。地方国资与基金掏钱建羽绒、牛仔、针织产线，要的是本地产业和就业，不是无条件替上市公司背旧债。</p>
+        <p style="margin:0 0 26px 0;"><strong>第三层，牌桌换了主客。</strong>当年卖一件羽绒服能靠品牌定出高溢价。今天上海总部砍到只剩电商品牌商品、财务与董办合规，全链条退守贵州给ZARA、京东、热风做代工，就是从赚品牌溢价退到赚加工费。品牌卖不起价，制造又不是大股东，夹心位置最尴尬。</p>
+        <section style="margin:26px 0 28px 0;padding:20px 22px;background-color:#faf8f4;border-top:2px solid #16233b;border-bottom:2px solid #16233b;"><p style="margin:0;font-size:16px;color:#16233b;font-weight:bold;line-height:1.85;text-align:center;">同一条贵州产线，贴别人的标是快反爆款，贴自己的标却卖不动。不是衣服变差了，是年轻人的信任账户早被旧库存耗光了。</p></section>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">03</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">制度缝隙在哪里：三个被挤压的人与三张不对等账本</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">老企业转身从来不是请客吃饭。美邦在12月17日的全员信里，说了两句极有分量的实话：对离开的同事说“工资、补偿、社保，我们会逐步安排兑现”；对供应商说“结算节奏会有变化，恳请理解，我们共渡”。</p>
+        <p style="margin:0 0 18px 0;">翻译成普通人听得懂的话：现金紧张，账期拉长，大家得先扛一扛。可把所有参与方摆到同一张桌子上，你会发现每个角色扛风险的能力完全不对等。</p>
+        <table style="width:100%;border-collapse:collapse;margin:8px 0 30px 0;font-size:13px;line-height:1.65;"><thead><tr style="background-color:#16233b;color:#faf7f0;"><th style="padding:10px 8px;text-align:left;width:18%;">角色</th><th style="padding:10px 8px;text-align:left;width:41%;">真实难处</th><th style="padding:10px 8px;text-align:left;width:41%;">规则缝隙与痛点</th></tr></thead><tbody><tr style="border-bottom:1px solid #e6e9ef;"><td style="padding:10px 8px;font-weight:bold;color:#16233b;">美邦与合资方</td><td style="padding:10px 8px;color:#475569;">直营房租与总部费用沉重，高负债率约92.5%几乎没有融资余地，只能借地方国资10%持股平台轻装重来。</td><td style="padding:10px 8px;color:#2c3038;">对外释放10.6亿框架合同预期稳住市场，对内却把补偿金和货款拉成“逐步兑现”与展期结算。</td></tr><tr style="border-bottom:1px solid #e6e9ef;background-color:#faf8f4;"><td style="padding:10px 8px;font-weight:bold;color:#16233b;">员工与小供应商</td><td style="padding:10px 8px;color:#475569;">上海总部岗位收缩，留任员工绩效重算；面料辅料小厂往往提前垫付现金，一旦断流就是灭顶之灾。</td><td style="padding:10px 8px;color:#2c3038;">欠薪和分期协议一旦签下，追偿周期极长；若拖至破产重整，普通供应商债权排在职工债权与税款之后。</td></tr><tr style="border-bottom:1px solid #16233b;"><td style="padding:10px 8px;font-weight:bold;color:#b08d57;">消费者与小散户</td><td style="padding:10px 8px;color:#475569;">怀旧买衣分不清“代工同厂品质”和“贴牌清仓尾货”；散户看到“大单合作”容易误当成反转信号。</td><td style="padding:10px 8px;color:#2c3038;">深交所交易类退市连续20日低于1元直接摘牌，连15个交易日的退市整理期都不给，逃生窗口极窄。</td></tr></tbody></table>
+        <p style="margin:0 0 18px 0;">这就是商业转型里最常见的一道制度缝隙。企业用“主动收束”“战略合作”体面地隔离风险，把制造资产放进持股10%的新合资公司里防火墙隔离；与此同时，历史包袱留在了母公司账上，等着慢慢消化。</p>
+        <p style="margin:0 0 26px 0;">每个动作都在现行公司法与合同规则允许的边界里运转。但拼在一起的结果是：掌握信息与合同起草权的一方总能排定“先给谁后给谁”，而排在最后面的小供应商和信息滞后的散户，往往成了最先承受流动性寒意的人。</p>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">04</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">面值退市倒计时：为什么这次连逃生通道都不一样</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">很多人买低价股有个错觉，觉得“都跌到一块钱以下了，还能跌到哪儿去”。在现行退市新规面前，这种念头最容易让人亏得渣都不剩。</p>
+        <p style="margin:0 0 18px 0;">按《深圳证券交易所股票上市规则》第9.2.1条规定，股票只要通过交易系统连续20个交易日每日收盘价均低于1元，就会触发<strong>交易类强制退市</strong>。美邦在12月18日跌到0.93元，意味着20个交易日的计时器已经按下了第一格。</p>
+        <p style="margin:0 0 26px 0;">更冷酷的条款在后面。和财务类退市不同，依规则第9.6.1条等配套规定，因连续低于1元触发的交易类强制退市，<strong>不进入退市整理期</strong>。过去那种“最后十五天还能博一把反弹逃跑”的老黄历彻底作废，一旦拍板直接摘牌，转去全国中小企业股份转让系统（老三板），流动性断崖式下跌。</p>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">05</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">四张实操防身卡：别替老品牌的转型账买单</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">看懂别人家的崩塌不是为了看热闹，而是为了护住自家钱包。不管你是正遭遇公司“主动收束”的打工人、被拖账期的小老板，还是想买件过冬羽绒服或者盯低价股的普通人，下面四条规矩可以直接照抄：</p>
+        <section style="margin:0 0 26px 0;padding:18px 20px;background-color:#faf8f4;border-radius:6px;"><p style="margin:0 0 14px 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">1. 打工人遇“逐步兑现”，先把违约条款写死</strong><br/>依《劳动合同法》第46、47条，公司解除或裁员须按工作年限每满一年补一个月工资（N标准）。签分期协议须写死<strong>违约加速条款</strong>：“任一期逾期超3日，余款立即到期并可申请执行”。同步留存工资流水、社保截图和离职原因证明，保住失业金资格。</p><p style="margin:0 0 14px 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">2. 供应商遇“结算调整”，别闭眼继续垫货</strong><br/>先核清签约主体是母公司还是新合资公司。依《民法典》第527条<strong>不安抗辩权</strong>，握有确切经营恶化证据（如公告、逾期单）可发函中止供货并要求担保，切记留证以免反担违约责任。要接单就改现款现货，因为按《企业破产法》第113条，普通债权清偿排在职工工资、社保和税款之后。</p><p style="margin:0 0 14px 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">3. 买过冬羽绒服，只看水洗标三行硬字</strong><br/>不管清仓还是白牌，只认现行<strong>GB/T 14272-2021</strong>，看<strong>绒子含量</strong>（新国标底线50%，抗寒常见85%或90%）而不是旧词“含绒量”，再核充绒克数。同产线不等于同品控，打三折前先算每克绒子花多少钱。</p><p style="margin:0 0 0 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">4. 散户盯“大单转型股”，查清框架与持股</strong><br/>见“十亿战略合同”，先找公告三个词：<strong>框架合同</strong>（无硬采购承诺）、<strong>金额上限</strong>（非保底业绩）、<strong>持股比例</strong>（并表还是参股）。像美邦仅占贵州工厂10%、净资产剩1.30亿、负债率约92.5%，还要盯紧连续20日1元红线，别拿家里钱赌无整理期的流动性黑洞。</p></section>
+        <p style="margin:0 0 26px 0;">美邦的信结尾写着“2027，只许赢”。一个撑了三十一年的老牌子肯脱下西装进山缝衣服，本身不丢人。丢人的从来不是退守代工，而是在商业规律彻底改写之后，还让人拿过去的回忆去填今天的漏洞。你衣柜里还有美特斯邦威吗，评论区聊聊你当年花多少钱买的第一件。</p>
+        <section style="margin-top:26px;padding-top:14px;border-top:1px solid #e8e4dc;font-size:12px;color:#8c95a0;line-height:1.75;">
+          <p style="margin:0 0 4px 0;font-weight:bold;color:#5c6675;">本文参考公开资料与判例：</p>
+          <p style="margin:0;">① 美邦服饰（002269.SZ）2025年年度报告、2026年第三季度报告及2026年中期门店数据；② 美邦服饰2026年11月26日重大合同进展公告（10.6亿元供应链采购框架合同及10亿元委托加工框架合同）；③ 美邦人公众号2026年12月17日《致全体同事的一封信——关于2027转型》；④ 美邦服饰2026年12月18日可能被终止上市风险提示公告（收盘0.93元/股）；⑤ 《深圳证券交易所股票上市规则》第9.2.1条、第9.6.1条；⑥ 《中华人民共和国劳动合同法》第46条、第47条；⑦ 《中华人民共和国民法典》第527条；⑧ 《中华人民共和国企业破产法》第113条；⑨ GB/T 14272-2021《羽绒服装》国家标准；⑩ 小宇宙《商业早8点》2026年12月19日节目。</p>
+        </section>
+      </section>
+    </div>
+  </div>
+  <div id="vVid" class="hidden">
+    <section class="card">
+      <div class="meta-hd" style="margin-bottom:12px"><span style="font-size:15px;color:#16233b">60 秒高网感一气呵成口播稿</span><button class="btn btn-gold" id="bScript" type="button">一键复制口播稿</button></div>
+      <div id="vidScript">
+        <div class="tblock"><span class="tbadge">0-3秒</span><p style="margin:0;line-height:1.8">年卖近百亿的美邦，破一块钱了。</p></div>
+        <div class="tblock"><span class="tbadge">3-18秒</span><p style="margin:0;line-height:1.8">咱谁没穿过他家格子衫。当年五千家店，一年卖九十九亿。今年前三季度营收不到三亿，昨天收盘九毛三，十八年头一回破面。</p></div>
+        <div class="tblock"><span class="tbadge">18-35秒</span><p style="margin:0;line-height:1.8">都说签了十亿大单。彪子给你算算。十点六亿采购，十亿给贵州厂加工，毛差不到百分之六。工厂还是合资的，美邦只占一成。</p></div>
+        <div class="tblock"><span class="tbadge">35-52秒</span><p style="margin:0;line-height:1.8">最难的是夹在中间的人。补偿逐步给，账期往后拖。规则写了，连跌二十天破一元直接摘牌，整理期都不给。老牌认怂不丢人，咱得搁心里算明白。</p></div>
+        <div class="tblock"><span class="tbadge">52-60秒</span><p style="margin:0;line-height:1.8">买羽绒服认准绒子含量。拖账期先留证据。你第一件美邦多少钱，评论区唠。</p></div>
+      </div>
+      <p style="margin:12px 0 0;font-size:12px;color:#b08d57;font-weight:600">合规角标：本文与视频仅作公开财报与商业规则解析，不构成任何投资建议。</p>
+    </section>
+    <section class="card">
+      <div class="meta-hd" style="margin-bottom:10px"><span style="font-size:15px;color:#16233b">豆包视频 / 即梦一键生成画面指令</span><button class="btn-mini" id="bPrompt" type="button">复制指令</button></div>
+      <div class="prompt-box" id="txtPrompt">竖屏9:16，35mm胶片微颗粒质感，自然市井暖黄灯光，严禁都市写字楼和精致书桌白领风格。主角设定为45岁微胖圆脸泛红肤感东北大叔（彪子），穿深色棉夹克叠穿橄榄棕毛衣，站在老小区阳台晾衣架旁或北方小馆子木桌边，手持手机显示旧衣照片与账本纸笔，边比划边像跟老铁饭桌唠嗑一样说话，语速干脆接地气。空镜穿插：晚间空荡的步行街旧服装门店招牌、现代化贵州纺织车间缝纫机流水线、黑色笔记本上圈出“10.6亿 vs 10%”手写算账特写、羽绒服水洗标“GB/T 14272-2021 绒子含量”微距特写、结尾黑屏香槟金大字“情怀归情怀，账本归账本”。无夸张情绪表情，克制真实纪实风。</div>
+    </section>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const toast=document.getElementById('toast');let tm;
+function tip(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove('show'),2400)}
+async function copyTxt(t,m){try{await navigator.clipboard.writeText(t);tip(m)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);tip(m)}}
+document.getElementById('bCopyWechat').onclick=async()=>{const el=document.getElementById('wechat-copy-target');try{if(navigator.clipboard&&window.ClipboardItem){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.outerHTML],{type:'text/html'}),'text/plain':new Blob([el.innerText],{type:'text/plain'})})]);tip('已一键复制排版，直接去公众号 Ctrl+V 即可！');return}}catch(e){}const r=document.createRange();r.selectNodeContents(el);const s=window.getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();tip('已一键复制排版，直接去公众号 Ctrl+V 即可！')};
+document.getElementById('bTitle').onclick=()=>copyTxt(document.getElementById('txtTitle').textContent.trim(),'已复制标题');
+document.getElementById('bSum').onclick=()=>copyTxt(document.getElementById('txtSum').textContent.trim(),'已复制摘要');
+document.getElementById('bPrompt').onclick=()=>copyTxt(document.getElementById('txtPrompt').textContent.trim(),'已复制豆包画面指令');
+document.getElementById('bScript').onclick=()=>{const ls=[...document.querySelectorAll('#vidScript .tblock')].map(b=>'【'+b.querySelector('.tbadge').textContent+'】\n'+b.querySelector('p').textContent);copyTxt(ls.join('\n\n'),'已复制 60 秒完整口播稿')};
+document.getElementById('tArt').onclick=()=>{document.getElementById('tArt').classList.add('active');document.getElementById('tVid').classList.remove('active');document.getElementById('vArt').classList.remove('hidden');document.getElementById('vVid').classList.add('hidden')};
+document.getElementById('tVid').onclick=()=>{document.getElementById('tVid').classList.add('active');document.getElementById('tArt').classList.remove('active');document.getElementById('vVid').classList.remove('hidden');document.getElementById('vArt').classList.add('hidden')};
+</script>
+</body>
+</html>

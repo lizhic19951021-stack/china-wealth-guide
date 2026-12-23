@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>梅森深度观察 — 医保定额报销要来了，原研药差价得自己全掏</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#f4f5f7;color:#1f2937}
+.topbar{position:sticky;top:0;z-index:50;background:#16233b;color:#fff;padding:12px 18px;border-bottom:2px solid #b08d57;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px}
+.badge{background:#b08d57;color:#16233b;padding:3px 8px;border-radius:4px;font-size:12px;font-weight:800}
+.tabs{display:flex;gap:6px;background:rgba(255,255,255,.1);padding:4px;border-radius:8px}
+.tab-btn{border:none;background:transparent;color:#cbd5e1;padding:6px 12px;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer}
+.tab-btn.active{background:#b08d57;color:#16233b}
+.btn{border:none;border-radius:7px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.btn-gold{background:#b08d57;color:#16233b}
+.btn-mini{background:#fff;border:1px solid #d1d5db;color:#374151;padding:3px 9px;border-radius:5px;font-size:12px;cursor:pointer}
+.wrap{max-width:760px;margin:20px auto 60px;padding:0 14px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.meta-row{margin-bottom:12px}
+.meta-row:last-child{margin-bottom:0}
+.meta-hd{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:#b08d57;margin-bottom:4px}
+.stage{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:32px 28px 44px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.hidden{display:none!important}
+.tblock{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 0;border-bottom:1px dashed #e5e7eb}
+.tblock:last-child{border-bottom:none}
+.tbadge{background:#16233b;color:#f6efe2;font-size:12px;font-weight:700;padding:4px 8px;border-radius:6px;border-left:3px solid #b08d57;text-align:center;height:fit-content}
+.prompt-box{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:8px;font-size:13px;line-height:1.75;border-left:4px solid #b08d57}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#16233b;color:#faf7f0;border:1px solid #b08d57;padding:10px 20px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99}
+.toast.show{opacity:1}
+@media(max-width:600px){.stage{padding:20px 16px 32px}.tblock{grid-template-columns:1fr;gap:6px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="badge">梅森深度观察</span><span>公众号一键排版发布台</span></div>
+  <div class="tabs">
+    <button class="tab-btn active" id="tArt" type="button">深度长文（一键排版）</button>
+    <button class="tab-btn" id="tVid" type="button">60秒口播稿+豆包指令</button>
+  </div>
+  <button class="btn btn-gold" id="bCopyWechat" type="button">一键复制排版到公众号</button>
+</header>
+<main class="wrap">
+  <div id="vArt">
+    <section class="card">
+      <div class="meta-row">
+        <div class="meta-hd"><span>公众号标题（已定稿）</span><button class="btn-mini" id="bTitle" type="button">复制标题</button></div>
+        <div id="txtTitle" style="font-size:15px;font-weight:700;color:#16233b">医保定额报销要来了，原研药差价得自己全掏</div>
+      </div>
+      <div class="meta-row">
+        <div class="meta-hd"><span>公众号摘要</span><button class="btn-mini" id="bSum" type="button">复制摘要</button></div>
+        <div id="txtSum" style="font-size:13px;color:#4b5563;line-height:1.6">12月12日全国医疗保障工作会议敲定，用5年左右实现目录内集采药品医保支付标准到位，同时探索放开1.5万亿元职工医保个人账户购买商业健康险。翻开3.59万亿元医保基金公报与测算账本，看清原研药多掏的钱去哪了，以及普通家庭避开商保套壳的4条硬核防身步骤。</div>
+      </div>
+    </section>
+    <div class="stage">
+      <section id="wechat-copy-target" style="font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;font-size:15.5px;line-height:1.95;color:#2b2f36;letter-spacing:0.8px;word-wrap:break-word;background-color:#ffffff;">
+        <section style="margin:0 0 28px 0;padding-bottom:14px;border-bottom:1px solid #ece7df;">
+          <p style="margin:0 0 6px 0;font-size:12px;color:#b08d57;letter-spacing:2.5px;font-weight:bold;">梅森深度观察</p>
+          <p style="margin:0;font-size:13px;color:#8c95a0;">2026-12-23 · 赛道2 医疗医药与公共福利账本 · 深度账本与防身指南</p>
+        </section>
+        <p style="margin:0 0 18px 0;">带爸妈去社区卫生服务中心拿降压药，不少人已经发现一件反常事。药还是那个药盒，窗口刷完医保卡，屏幕跳出来的现金自付金额，比前年一下子多了十几甚至二十来块。</p>
+        <p style="margin:0 0 18px 0;">很多人第一反应是，是不是医院乱收费，或者今年医保又悄悄缩水了。其实都不是，是报销的算账尺子换了。</p>
+        <p style="margin:0 0 18px 0;">就在<strong>2026年12月12日</strong>，全国医疗保障工作会议甩出两句话，直接改写未来五年每个家庭的看病账本。第一句，大力推进集采药品医保支付标准落地，<strong>用5年左右时间实现目录内集采药品医保支付标准实施到位</strong>。第二句，持续探索拓展职工医保个人账户资金使用范围，<strong>支持职工用个人账户购买符合条件的商业健康保险</strong>。</p>
+        <p style="margin:0 0 26px 0;">这两句话放在一起读，背后的资金算盘清清楚楚。再叠加<strong>2027年1月1日</strong>正式施行的《中华人民共和国医疗保障法》，今天不喊口号，咱们直接把国家医保局的公开收支账本翻开，算透三笔钱：统筹基金为什么要锁死上限，吃原研药多掏的差价怎么算，以及你卡里躺着的那笔个账余额，该不该去买商业健康险。</p>
+        <table style="width:100%;border-collapse:collapse;margin:24px 0 26px 0;background-color:#faf8f4;border-top:2px solid #16233b;border-bottom:1px solid #e6dfd3;"><tr><td style="width:33.3%;padding:16px 8px;text-align:center;border-right:1px solid #ebe5da;vertical-align:top;"><p style="margin:0 0 4px 0;font-size:21px;font-weight:bold;color:#16233b;">5年</p><p style="margin:0;font-size:11px;color:#7a828e;line-height:1.5;">目录内集采药医保支付标准<br/>全国实施到位时间表</p></td><td style="width:33.3%;padding:16px 8px;text-align:center;border-right:1px solid #ebe5da;vertical-align:top;"><p style="margin:0 0 4px 0;font-size:21px;font-weight:bold;color:#b08d57;">1.5万亿+</p><p style="margin:0;font-size:11px;color:#7a828e;line-height:1.5;">截至2025年末职工医保<br/>个人账户累计结存规模</p></td><td style="width:33.3%;padding:16px 8px;text-align:center;vertical-align:top;"><p style="margin:0 0 4px 0;font-size:21px;font-weight:bold;color:#16233b;">3331个</p><p style="margin:0;font-size:11px;color:#7a828e;line-height:1.5;">2026年新版国家医保目录<br/>收载药品总数（新增107个）</p></td></tr></table>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">01</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">一张药单两种算法：为什么同盒原研药自付翻了两倍多</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">先说清楚“定额报销”到底是怎么算账的。过去几十年，医保走的是“按实际售价比例报销”。药越贵，医保基金掏的绝对金额就越大，相当于大家凑钱一起补贴了高价药的品牌溢价。</p>
+        <p style="margin:0 0 18px 0;">上海等地先行试点的规则，把尺子改成了“按基准价定额买单”。同一通用名、同一剂型的药，医保基金只认国家集采中选价作为唯一报销基数。你可以继续选贵价原研药，但<strong>超出支付标准的那一截差价，统筹基金一分不再兜底</strong>。</p>
+        <section style="margin:20px 0 22px 0;padding:18px 20px;background-color:#faf8f4;border-left:3px solid #16233b;"><p style="margin:0 0 8px 0;font-size:14px;font-weight:bold;color:#16233b;">算账示意（按慢病常见价差与70%报销比例测算，非具体单一挂网价）</p><p style="margin:0;font-size:14.5px;color:#3c424d;line-height:1.85;">假设某常用慢病药，集采中选仿制药为<strong>5元/盒</strong>（即医保支付标准），未中选原研药挂网价为<strong>30元/盒</strong>，职工门诊综合报销比例按<strong>70%</strong>估算。<br/>旧规则下买原研药：医保报销30×70%＝<strong>21元</strong>，个人自付<strong>9元</strong>。<br/>定额报销下买中选药：医保报销5×70%＝<strong>3.5元</strong>，个人自付<strong>1.5元</strong>。<br/>定额报销下执意买原研药：医保报销基数锁死在5元，依然只报<strong>3.5元</strong>；个人得付基准内1.5元加<strong>25元全额差价</strong>，现金支出直接跳到<strong>26.5元</strong>。</p></section>
+        <p style="margin:0 0 26px 0;">别小看一盒差十几二十块。慢病是天天吃、年年吃的硬开销。按一个月两盒算，旧规则下一年自己掏216元，定额规则下选原研一年掏<strong>636元</strong>，光差价多出420元。对家里同时吃三种慢病药的退休老人来说，一年多出的现金支出就是上千块。好消息是原研药不用到处托人找黄牛了，公立医院在完成集采约定采购量后仍保留自主采购空间，<strong>开得到，但得自己为品牌溢价签单</strong>。</p>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">02</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">翻开医保底账：3.59万亿池子与1.5万亿沉睡余额</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">看到自付涨了，先别急着情绪上头。换到统筹基金操盘手的椅子上看看数字，你就能理解这步棋为什么非走不可。</p>
+        <p style="margin:0 0 18px 0;">国家医保局《2025年全国医疗保障事业发展统计公报》摆着两本硬账。第一本是<strong>大池子</strong>：2025年全国基本医疗保险（含生育保险）基金总收入<strong>35,921.32亿元</strong>，总支出<strong>30,055.19亿元</strong>，统筹基金当期结存5,257.72亿元；单看职工医保统筹基金，收入18,292.91亿元，支出13,594.28亿元。账面虽然还有结余，但老龄化加速、新药谈判年年扩容（2026年目录又新增107个品种到3,331个），加上<strong>2027年居民医保个人缴费连续三年维持400元不变</strong>，大池子的支出斜率只会越来越陡。</p>
+        <section style="margin:20px 0 22px 0;padding:16px 18px;background-color:#faf8f4;border-left:3px solid #b08d57;"><p style="margin:0;font-size:15.5px;color:#16233b;font-weight:bold;line-height:1.75;">第二本账更扎眼：截至2025年末，职工医保个人账户全年收入6,390.69亿元，支出5,782.28亿元，<strong>累计结存突破1.5万亿元</strong>，约占全国基本医保基金累计结存的四分之一。年轻健康的人卡里趴着几千上万块动不了，老年慢病人群和重病家庭却被院外药与自费差价压得喘不过气。</p></section>
+        <p style="margin:0 0 26px 0;">看懂这两本账，12月12日会议的整盘棋就彻底通了。国家要的不是“抠门”，而是<strong>把每一分统筹资金从品牌溢价里抽出来，去兜真正能救命的底线</strong>。至于那些想要更高品质原研药、创新药或更好就医体验的需求，制度给它留了另一条出口：盘活这<strong>1.5万亿元个人账户结存</strong>，过渡期允许个账历年结余承接部分原研差价，同时引导资金对接商业健康险和商保创新药目录，推进基本医保与商保同步结算。</p>
+        <section style="margin:26px 0 28px 0;padding:20px 22px;background-color:#faf8f4;border-top:2px solid #16233b;border-bottom:2px solid #16233b;"><p style="margin:0;font-size:16px;color:#16233b;font-weight:bold;line-height:1.85;text-align:center;">基本医保守的是生存底线，定额报销划清了“谁为品牌溢价买单”的界线。想在底线之上多一份体面和选择，钱得从自己的个人账户与商业保险里找。</p></section>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">03</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">精算账本：放开个账买商保，真正的暗礁在哪里</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">干了九年保险精算风控与渠道管理，我看到“支持个账购买商业健康险”这句话，第一反应不是拍手叫好，而是立马摸出计算器找三个风险点。</p>
+        <p style="margin:0 0 18px 0;"><strong>第一个暗礁是“逆选择”。</strong>商业健康险能活下去，靠的是大量健康年轻人的保费摊平少数大病赔付。如果开放个账买商保后，平台没有做好健康告知和分层定价，结果往往是身体有亚健康隐患、急着用高价原研药的人冲在最前面投保，年轻健康群体反而嫌麻烦不动。不出三年，赔付率一穿线，要么产品停售，要么第二年大幅涨价。</p>
+        <p style="margin:0 0 18px 0;"><strong>第二个暗礁是“套壳高佣金”。</strong>1.5万亿元沉淀资金是一块超级大肥肉，历史上凡是医保卡能刷钱的地方，总有人想着法儿套利。以前是药店刷卡买牙膏保健品，现在已有<strong>22个省份</strong>划定零售药店个账支付白名单。放到商保里也一样，如果某款“可刷医保卡买”的产品暗藏高免赔额、严苛的院外药限制，或者把大部分保费消耗在渠道佣金上，消费者看似没掏现金，其实是用自己救命的沉淀余额替别人交了推广费。</p>
+        <p style="margin:0 0 26px 0;"><strong>第三个暗礁是认知错位。</strong>很多家庭误以为“买了能刷医保卡的商保，就能报销所有原研药”。实际上，普通百万医疗险大多设有<strong>1万元免赔额</strong>，平时社区医院买一盒30元的降压原研药，一年多掏的四百多块差价，压根摸不到免赔门槛。真正能兜底的，是大病住院和目录外高价抗癌创新药，不是日常几十块的慢病药盒。</p>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">04</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">三方账本对照：夹在规则缝隙里的每个角色</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">这场从“按价报销”切向“按标准报销 + 多层次商保”的转向，没有哪个角色是纯赢家，也没哪个角色存心作恶。把三方难处摆上桌，看清各自的算盘和越界风险。</p>
+        <table style="width:100%;border-collapse:collapse;margin:8px 0 30px 0;font-size:13px;line-height:1.65;"><thead><tr style="background-color:#16233b;color:#faf7f0;"><th style="padding:10px 8px;text-align:left;width:18%;">角色</th><th style="padding:10px 8px;text-align:left;width:41%;">真实难处</th><th style="padding:10px 8px;text-align:left;width:41%;">规则缝隙与卡点</th></tr></thead><tbody><tr style="border-bottom:1px solid #e6e9ef;"><td style="padding:10px 8px;font-weight:bold;color:#16233b;">医保统筹与监管</td><td style="padding:10px 8px;color:#475569;">老龄化推高医疗刚需，2027年居民缴费连三年冻在400元，新药年年扩容，基金必须守住收支底线。</td><td style="padding:10px 8px;color:#2c3038;">过去按实际药价比例报销变相补贴了高价药，未来5年靠支付标准收口，但各地过渡节奏与药店白名单执行标准仍不统一。</td></tr><tr style="border-bottom:1px solid #e6e9ef;background-color:#faf8f4;"><td style="padding:10px 8px;font-weight:bold;color:#16233b;">药企、医院与保司</td><td style="padding:10px 8px;color:#475569;">药企面临集采压价与研发回收双挤；医院要平衡约定采购量与患者诉求；保司渴望盘活1.5万亿个账增量。</td><td style="padding:10px 8px;color:#2c3038;">部分销售渠道借“个账可买”制造紧迫感，推销高免赔、窄责任套壳险；个别医院口头引导“只有高价原研药才管用”放大焦虑。</td></tr><tr style="border-bottom:1px solid #16233b;"><td style="padding:10px 8px;font-weight:bold;color:#b08d57;">普通参保家庭</td><td style="padding:10px 8px;color:#475569;">既怕慢病药换了仿制药控制不住指标，又担心不买原研委屈父母；手握个账余额却看不懂繁杂的免赔与清单。</td><td style="padding:10px 8px;color:#2c3038;">在信息不对称下容易两头花冤枉钱，既自付了日常慢病高价差额，又拿个账买回重复保障或用不上的商保产品。</td></tr></tbody></table>
+        <section style="margin:40px 0 22px 0;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#b08d57;letter-spacing:2px;">05</p><p style="margin:0 0 10px 0;font-size:19px;font-weight:bold;color:#16233b;line-height:1.4;">拿来就能用：普通家庭避开冤枉钱的4步防身清单</p><section style="width:30px;height:2px;background-color:#b08d57;"></section></section>
+        <p style="margin:0 0 18px 0;">2027年1月1日《中华人民共和国医疗保障法》（7章56条）就要正式落地，医保法治化和定额支付只会更刚性。别等站在缴费窗口发懵，今晚回家按这4步把自己和爸妈的医保账理顺。</p>
+        <section style="margin:0 0 26px 0;padding:18px 20px;background-color:#faf8f4;border-radius:6px;"><p style="margin:0 0 14px 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">第一步 · 先分清“真不适”还是“心理依赖”</strong><br/>对于血压、血脂、血糖这类常规慢病药，优先问医生一句：“<strong>这款集采中选药有没有通过国家一致性评价，我爸妈换用后需要隔多久复查一次指标？</strong>”上海瑞金、北京宣武等三甲医院多项真实世界研究已证实，常规慢病领域中选仿制药与原研药疗效与安全性无统计学差异。真出现个体不耐受或指标波动，再把原研药差价列入年度现金预算。</p><p style="margin:0 0 14px 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">第二步 · 把卡里闲钱先用在“全国跨省共济”上</strong><br/>职工医保个账已实现全国跨省共济。年轻人常年不生病，钱趴在卡里睡大觉，不如在国家医保服务平台 App 里绑定异地父母，把历年结余用来合规抵充父母挂号、住院及规定范围内的购药差额。同时留意所在省的<strong>定点零售药店个账支付白名单</strong>（全国已有22个省份明确边界），别指望再刷卡买非白名单日用品。</p><p style="margin:0 0 14px 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">第三步 · 用个账买商保，死盯“三查一不碰”</strong><br/>若本地落地个账买商保通道，签单前务必核对三件事：<strong>一查是否含“外购药/商保创新药目录”直付或同步结算</strong>；<strong>二查免赔额与续保稳定性</strong>（优先看保证续保条款及既往症赔付比例，别买一年期停售风险高的杂牌险）；<strong>三查是不是和家里已有的惠民保或百万医疗险重复</strong>。绝不碰打着“医保卡福利、不买亏了”旗号推销的返还型或高手续费套壳产品。</p><p style="margin:0 0 0 0;font-size:14.5px;line-height:1.85;"><strong style="color:#16233b;">第四步 · 留好复查记录与结算明细单</strong><br/>窗口结账别顺手扔掉票据。拿到发票重点看三行字：“<strong>医保统筹支付</strong>”“<strong>分类自负/个人现金自付</strong>”“<strong>目录外全自费</strong>”。一旦发现某药从“统筹报销大头”突然变成“自付大头”，先核对是不是触发了集采支付标准差价，再对照处方决定是让医生调回中选通用名，还是走院外合规渠道比价。</p></section>
+        <p style="margin:0 0 26px 0;">制度在划边界，钱袋子得靠自己看门。国家替14亿人守住了“基本医保守底线”的盘子，我们自己得守住“每一分个账余额花在刀刃上”的理性。<strong>把底账算明白，比骂一百句都管用。</strong></p>
+        <section style="margin-top:26px;padding-top:14px;border-top:1px solid #e8e4dc;font-size:12px;color:#8c95a0;line-height:1.75;">
+          <p style="margin:0 0 4px 0;font-weight:bold;color:#5c6675;">本文参考公开资料与判例：</p>
+          <p style="margin:0;">国家医疗保障局 2026年12月12日全国医疗保障工作会议官方通稿；国家医疗保障局《2025年全国医疗保障事业发展统计公报》；十四届全国人大常委会第二十四次会议2026年8月28日通过《中华人民共和国医疗保障法》（共7章56条，2027年1月1日施行）；国务院《关于建立健全职工基本医疗保险门诊共济保障机制的指导意见》；上海市及22省定点零售药店个人账户支付白名单公开政策文件；上海瑞金医院、北京宣武医院等公开真实世界研究报道；第一财经、证券时报、新浪财经、36氪、凤凰网 2026年12月公开报道。文中“5元中选药 vs 30元原研药、70%报销比例”系公开测算逻辑模型示意，各省具体挂网价与报销比例以当地医保目录为准。</p>
+        </section>
+      </section>
+    </div>
+  </div>
+  <div id="vVid" class="hidden">
+    <section class="card">
+      <div class="meta-hd" style="margin-bottom:12px"><span style="font-size:15px;color:#16233b">60 秒高网感一气呵成口播稿</span><button class="btn btn-gold" id="bScript" type="button">一键复制口播稿</button></div>
+      <div id="vidScript">
+        <div class="tblock"><span class="tbadge">0-3秒</span><p style="margin:0;line-height:1.8">爸妈拿原研药多掏二十多，先别骂医院。</p></div>
+        <div class="tblock"><span class="tbadge">3-18秒</span><p style="margin:0;line-height:1.8">12月12号全国医保会议定调，五年推进集采药定额报销。医保只认中选价，假设五块对三十块、报七成，以前原研掏九块，新规下差价二十五全自己扛，现金直奔二十六块五。</p></div>
+        <div class="tblock"><span class="tbadge">18-35秒</span><p style="margin:0;line-height:1.8">你品品这本底账，去年支出三万亿出头，居民缴费三年死扛四百没涨，统筹保救命钱，保不住品牌溢价。另一头开了口子，一万五千亿个账余额，探索放开买商业健康险。</p></div>
+        <div class="tblock"><span class="tbadge">35-52秒</span><p style="margin:0;line-height:1.8">我是彪子，干了九年保险精算，别听人喊不买亏了就整张套壳险。百万医疗一万才起赔，平时拿药差价它不管。真要买先查外购药、保证续保，再看看跟已有保单撞没撞车。</p></div>
+        <div class="tblock"><span class="tbadge">52-60秒</span><p style="margin:0;line-height:1.8">先把个账跨省共济绑给爸妈，慢病药问清一致性评价。关注彪子，把药单账算明白。</p></div>
+      </div>
+      <p style="margin:12px 0 0;font-size:12px;color:#b08d57;font-weight:600">合规角标：本文与脚本基于国家医保局公开统计公报及政策通稿做财务机制拆解，不构成任何具体保险产品购买或用药调整指令；慢病换药请遵临床医生医嘱，各地报销比例及个账买商保落地时间以当地医保局官方文件为准。</p>
+    </section>
+    <section class="card">
+      <div class="meta-hd" style="margin-bottom:10px"><span style="font-size:15px;color:#16233b">豆包视频 / 即梦一键生成画面指令</span><button class="btn-mini" id="bPrompt" type="button">复制指令</button></div>
+      <div class="prompt-box" id="txtPrompt">9:16竖屏，35mm胶片微颗粒纪实风格，自然冷暖光对比。主角是一位45岁微胖圆脸、肤感略泛红的东北大叔（彪子），穿着深蓝色工装夹克叠穿橄榄棕色粗针毛衣，坐在老小区带铝框窗台的阳台小木桌旁，桌上摊着几张医保结算单、药盒模型和一个磨损的塑料计算器，眼神诚恳直率、带点东北老铁唠嗑的松弛感。0-3秒近景特写大叔捏着结账单指给镜头看，随后切自然半身中景手势比划算账；18-35秒穿插社区医院缴费窗口、医保卡刷卡特写与药房白名单公示牌的写实空镜（无任何真实医院招牌与人脸）；35-52秒切回阳台，大叔皱眉摊手提醒别被套壳险忽悠，画面短暂黑屏弹出暗铜金大字“医保保底线 · 溢价自己扛”；52-60秒稳推近景微笑点头收尾，生活气息浓厚，严禁出现都市写字楼西装精英书桌模板。</div>
+    </section>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const toast=document.getElementById('toast');let tm;
+function tip(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove('show'),2400)}
+async function copyTxt(t,m){try{await navigator.clipboard.writeText(t);tip(m)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);tip(m)}}
+document.getElementById('bCopyWechat').onclick=async()=>{const el=document.getElementById('wechat-copy-target');try{if(navigator.clipboard&&window.ClipboardItem){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.outerHTML],{type:'text/html'}),'text/plain':new Blob([el.innerText],{type:'text/plain'})})]);tip('已一键复制排版，直接去公众号 Ctrl+V 即可！');return}}catch(e){}const r=document.createRange();r.selectNodeContents(el);const s=window.getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();tip('已一键复制排版，直接去公众号 Ctrl+V 即可！')};
+document.getElementById('bTitle').onclick=()=>copyTxt(document.getElementById('txtTitle').textContent.trim(),'已复制标题');
+document.getElementById('bSum').onclick=()=>copyTxt(document.getElementById('txtSum').textContent.trim(),'已复制摘要');
+document.getElementById('bPrompt').onclick=()=>copyTxt(document.getElementById('txtPrompt').textContent.trim(),'已复制豆包画面指令');
+document.getElementById('bScript').onclick=()=>{const ls=[...document.querySelectorAll('#vidScript .tblock')].map(b=>'【'+b.querySelector('.tbadge').textContent+'】\n'+b.querySelector('p').textContent);copyTxt(ls.join('\n\n'),'已复制 60 秒完整口播稿')};
+document.getElementById('tArt').onclick=()=>{document.getElementById('tArt').classList.add('active');document.getElementById('tVid').classList.remove('active');document.getElementById('vArt').classList.remove('hidden');document.getElementById('vVid').classList.add('hidden')};
+document.getElementById('tVid').onclick=()=>{document.getElementById('tVid').classList.add('active');document.getElementById('tArt').classList.remove('active');document.getElementById('vVid').classList.remove('hidden');document.getElementById('vArt').classList.add('hidden')};
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "slot": "S-01",
+  "status": "ready_for_review",
+  "publish_gate": "user_manual_review_required",
+  "title": "2027年个税扣除只剩8天，别闭眼点一键带入，这几个地方点错了明年白多交几千税",
+  "summary": "截止12月31日剩最后8天。算清两笔公开模拟账：月薪1.5万扣满7.8万少交6,540元，夫妻20%对3%档（扣后不掉档）全额扣比各半多省2,040元，避开租房失效与房贷租房互斥三大雷。",
+  "layout_mode": "narrative",
+  "replaces": "topic-20261223-medical-quota-reimb.html",
+  "workbench_url": "https://lizhic19951021-stack.github.io/china-wealth-guide/topic-20261223-tax-deduction.html",
+  "inline_wechat_url": "https://lizhic19951021-stack.github.io/china-wealth-guide/handoff/2026-12-23/article-inline-wechat.html",
+  "files": {
+    "article_inline_wechat": {
+      "path": "handoff/2026-12-23/article-inline-wechat.html",
+      "sha256": "603d3af0c57a4020008c02232e9fd490efece43d490391aaabd33f83f43e4fc8"
+    },
+    "article_md": {
+      "path": "handoff/2026-12-23/article.md",
+      "sha256": "30e7e28a7cafe0961bb057e3039a4876b4e60c1ec2755dfc0a4241e8602cd6b1"
+    },
+    "short_video_30s": {
+      "path": "handoff/2026-12-23/short-video-30s.md",
+      "sha256": "a9f7b4b257fa27e4720cbfc557566045052652f5ad844762e42d1b6aa24ccaf8"
+    },
+    "short_video_childcare_30s": {
+      "path": "handoff/2026-12-23/short-video-childcare-30s.md",
+      "sha256": "a3e91cf1717528420ec74d6a739a2a5f5c353156c7ab6d8eef55ce01fdc7e81d"
+    }
+  },
+  "gate_checks": {
+    "article_mode": "PASS (violations=0, warnings=0, han_chars=3496)",
+    "topic_mode": "PASS (violations=0, dedup_checked=true)"
+  },
+  "notes": "No personal anecdote placeholder included in public HTML; owner may add 2-3 lines of real App confirmation experience before final publish."
+}

@@ -1,0 +1,42 @@
+{
+  "topic_id": "2026-12-24-guobu-countdown",
+  "slot": "GM-1224-B",
+  "updated_at": "2026-12-24T13:38:00+08:00",
+  "schedule_cst": "2026-12-25 07:50",
+  "titles": {
+    "douyin_kuaishou": "国补剩6天，跨年开票作废吗",
+    "wechat_channels_bilibili_xhs": "国补剩6天，光付定金跨年开票最高白丢2万"
+  },
+  "caption": "离2026年底只剩6天，工作日仅5天。1月10日只是交材料缓冲期，发票和旧车证明硬卡12月31日。先查本地额度，甩给准备买车换家电的家人看。政策与额度以当地商务局最新公告为准。",
+  "tags": [
+    "国补",
+    "以旧换新",
+    "买车避坑",
+    "新能源汽车",
+    "彪子学理财"
+  ],
+  "files": {
+    "video_mp4": "https://lizhic19951021-stack.github.io/china-wealth-guide/assets/2026-12-24-guobu-countdown/guobu-24s.mp4",
+    "cover_3x4_png": "https://lizhic19951021-stack.github.io/china-wealth-guide/assets/2026-12-24-guobu-countdown/guobu-cover-3x4.png",
+    "cover_16x9_png": "https://lizhic19951021-stack.github.io/china-wealth-guide/assets/2026-12-24-guobu-countdown/guobu-cover-16x9.png"
+  },
+  "video_specs": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_seconds": 26.05,
+    "size_bytes": 5507756,
+    "codec": "h264/aac"
+  },
+  "exclusive_owners": {
+    "T3_local": [
+      "微信视频号",
+      "B站",
+      "今日头条(已首发)"
+    ],
+    "Muse": [
+      "抖音",
+      "快手",
+      "小红书"
+    ]
+  }
+}

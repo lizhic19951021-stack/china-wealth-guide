@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新能源车坏1颗电芯逼换整包，外修1次取消终身质保？｜中国财富管理指南 · 保险专栏</title>
+<meta name="description" content="2026年4月最小单元修复新规与6月9部门通知已落地，法定3年/6万公里三包与商业终身质保边界大不同。附5步留痕自查卡，买车续保前先存。">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f5f6f5; --surface: #fdfdfc; --surface-2: #f0f1ef;
+    --ink: #1b2129; --ink-2: #4a535e; --muted: #7b828a;
+    --line: #e2e3de; --line-strong: #c9cbc4;
+    --brand: #1d3a5f; --brand-soft: #e8edf3;
+    --gold: #9a7a24; --gold-strong: #7f6316; --gold-soft: #f4eeda;
+    --shadow: 0 1px 2px rgba(20,28,40,.05), 0 6px 20px rgba(20,28,40,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #0f1216; --surface: #171b21; --surface-2: #1e232a;
+      --ink: #edeeea; --ink-2: #b6bcc3; --muted: #8b9198;
+      --line: #2a2f36; --line-strong: #3a404a;
+      --brand: #7fa8d6; --brand-soft: #1c2836;
+      --gold: #cfa94e; --gold-strong: #dfc077; --gold-soft: #2a2414;
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    font-size: 16px; line-height: 1.85;
+  }
+  .serif { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+  a { color: var(--brand); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 860px; margin: 0 auto; padding: 0 20px; height: 54px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand-mark { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  .brand-mark:hover { text-decoration: none; }
+  .seal {
+    display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 4px;
+    background: var(--brand); color: var(--bg); font-size: 12px; font-weight: 700;
+  }
+  .nav-back { display: flex; gap: 10px; font-size: 13.5px; }
+  .nav-back a {
+    color: var(--ink-2); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line);
+    background: var(--surface); white-space: nowrap;
+  }
+  .nav-back a:hover { border-color: var(--brand); color: var(--brand); text-decoration: none; }
+  .progress-bar { position: fixed; top: 54px; left: 0; height: 2px; width: 0%; background: var(--gold); z-index: 45; transition: width .1s linear; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 34px 20px 64px; }
+  .article-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 36px 40px 42px; box-shadow: var(--shadow);
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 20px 12px 48px; }
+    .article-card { padding: 24px 18px 28px; border-radius: 10px; }
+    .nav-back .hide-sm { display: none; }
+  }
+  .meta-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+  .cat-pill {
+    display: inline-block; padding: 2px 10px; border-radius: 99px; font-weight: 700;
+    background: var(--gold-soft); color: var(--gold-strong); font-size: 12px; letter-spacing: .04em;
+  }
+  h1 { font-size: clamp(23px, 3.6vw, 31px); line-height: 1.34; margin: 0 0 14px; color: var(--ink); font-weight: 700; }
+  .lead-box {
+    margin: 0 0 26px; padding: 14px 18px; border-left: 3px solid var(--gold);
+    background: var(--gold-soft); border-radius: 0 8px 8px 0; font-size: 14.5px; color: var(--ink);
+    line-height: 1.75;
+  }
+  .kpi-row {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0 26px;
+  }
+  @media (max-width: 520px) { .kpi-row { grid-template-columns: 1fr; } }
+  .kpi {
+    background: var(--brand-soft); border: 1px solid var(--line); border-top: 2px solid var(--gold);
+    border-radius: 8px; padding: 14px 12px; text-align: center;
+  }
+  .kpi .v { font-size: 21px; font-weight: 700; color: var(--brand); font-family: Georgia, serif; }
+  .kpi .k { font-size: 12.5px; color: var(--ink-2); margin-top: 4px; line-height: 1.45; }
+  h2 {
+    font-size: 19px; line-height: 1.4; margin: 34px 0 14px; padding-bottom: 8px;
+    border-bottom: 1px solid var(--line); color: var(--ink); display: flex; align-items: center; gap: 10px;
+  }
+  h2 .num-tag {
+    display: inline-block; background: var(--brand); color: var(--bg);
+    font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 4px;
+    font-family: Georgia, serif; letter-spacing: .06em; flex-shrink: 0;
+  }
+  p { margin: 0 0 16px; color: var(--ink-2); text-align: justify; }
+  p strong { color: var(--ink); }
+  blockquote {
+    margin: 24px 0; padding: 16px 20px; background: var(--surface-2);
+    border-left: 3px solid var(--brand); border-radius: 0 8px 8px 0;
+    color: var(--ink); font-weight: 600; line-height: 1.8;
+  }
+  blockquote p { margin: 0; color: var(--ink); }
+  .table-scroll { overflow-x: auto; margin: 18px 0 24px; }
+  table {
+    border-collapse: collapse; width: 100%; min-width: 500px; font-size: 14px; line-height: 1.65;
+    border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface);
+  }
+  thead th { background: var(--surface-2); color: var(--ink); text-align: left; padding: 10px 12px; font-weight: 700; border-bottom: 1px solid var(--line-strong); }
+  tbody td { padding: 10px 12px; color: var(--ink-2); border-top: 1px solid var(--line); vertical-align: top; }
+  tbody tr:hover { background: var(--brand-soft); }
+  .case-box {
+    margin: 18px 0; padding: 16px 18px; background: var(--surface-2);
+    border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0;
+  }
+  .case-box h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--ink); }
+  .case-box p { margin: 0; font-size: 14.5px; }
+  .checklist-box {
+    margin: 26px 0; padding: 20px 22px; background: var(--surface-2);
+    border: 1px solid var(--line-strong); border-top: 3px solid var(--gold); border-radius: 10px;
+  }
+  .checklist-box h3 { margin: 0 0 4px; font-size: 16px; color: var(--ink); }
+  .checklist-box .sub { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+  .chk-list { list-style: none; margin: 0; padding: 0; }
+  .chk-list li { margin-bottom: 8px; }
+  .chk-list label {
+    display: flex; gap: 10px; align-items: flex-start; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 7px;
+    padding: 9px 12px; font-size: 14px; color: var(--ink-2); line-height: 1.65;
+  }
+  .chk-list input { accent-color: var(--brand); margin-top: 5px; flex-shrink: 0; }
+  .chk-progress { font-size: 12.5px; color: var(--gold-strong); font-weight: 700; margin-top: 10px; }
+  .refs {
+    margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); line-height: 1.75;
+  }
+  .cta-band {
+    margin-top: 30px; padding: 18px 20px; border-radius: 10px;
+    background: var(--brand-soft); border: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .cta-band .txt { font-size: 14px; color: var(--ink); }
+  .cta-band .btn {
+    display: inline-block; padding: 8px 16px; border-radius: 7px;
+    background: var(--brand); color: var(--bg); font-size: 13.5px; font-weight: 700;
+    text-decoration: none; white-space: nowrap;
+  }
+  .cta-band .btn:hover { filter: brightness(1.08); text-decoration: none; }
+  .more-box { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .more-box h3 { margin: 0 0 10px; font-size: 15px; color: var(--ink); }
+  .more-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .more-links a {
+    display: block; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--surface-2); font-size: 13.5px; color: var(--ink); line-height: 1.5;
+  }
+  .more-links a:hover { border-color: var(--brand); color: var(--brand); text-decoration: none; }
+  .more-links .mdate { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .site-foot { margin-top: 24px; font-size: 12px; color: var(--muted); line-height: 1.7; text-align: center; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand-mark serif" href="../#/">
+      <span class="seal">富</span>
+      <span>中国财富管理指南</span>
+    </a>
+    <nav class="nav-back" aria-label="返回导航">
+      <a href="../#/insurance">← 返回保险频道</a>
+      <a class="hide-sm" href="../#/tools">计算工具</a>
+    </nav>
+  </div>
+</header>
+<div class="progress-bar" id="rbar"></div>
+<main class="wrap">
+  <article class="article-card">
+    <div class="meta-top">
+      <span class="cat-pill">新能源车险 · 三电质保</span>
+      <span>2026-12-29</span>
+      <span>约 7 分钟阅读</span>
+      <span>作者：梅森li / 彪子</span>
+    </div>
+    <h1 class="serif">新能源车坏1颗电芯逼换整包，外修1次取消终身质保？</h1>
+    <div class="lead-box">2026年4月最小单元修复新规与6月9部门通知已落地，法定3年/6万公里三包与商业终身质保边界大不同。附5步留痕自查卡，买车续保前先存。</div>
+        <div class="kpi-row">
+          <div class="kpi"><div class="v">3年/6万km</div><div class="k">法定最低包修期<br>三包底线不可口头抹掉</div></div>
+          <div class="kpi"><div class="v">2026-04-01</div><div class="k">最小单元修复新规<br>先检后修 · 能修不换</div></div>
+          <div class="kpi"><div class="v">3份凭证</div><div class="k">外修必备证据链<br>工单 · 发票 · 合格证</div></div>
+        </div>
+        <p>2026年12月，国内最早一批大规模普及的新能源私家车，正集中走出原厂动力电池质保期。</p>
+        <p>干了9年汽车与车险风控，平时天天和保单免责条款、定损边界打交道，最近能明显感到一个信号，当年印在购车合同背面角落里的两行小字，正在变成真金白银的维修账单冲突。</p>
+        <p>很多车主提车时拿到“三电终身质保”，又按年交了新能源汽车商业车损险，便觉得往后用车稳了。</p>
+        <p>可真遇到底盘轻微托底、续航突然掉一大截，或者图省事在正规连锁店换过一次刹车片和空调滤芯，去申请电池检测时，很容易同时撞上三堵墙。</p>
+        <p>局部1颗电芯异常，售后报价往往直接给到整包更换；一查保养记录少了一次授权店工单，商业附加质保提示失效；转头报保险，对方又以“疑似电芯质量缺陷或自然衰减”为由暂缓赔付。</p>
+        <p>整包电池报价动辄占到二手残值一大半，三方却各有各的免责条文。</p>
+        <p>站到2026年末回头看，其实过去一年从工信部、商务部到各地司法裁判，已经密集落下了好几颗划边界的棋子。把车企与授权店、保险公司与独立修理厂、普通车主这三本账摊在桌面上逐笔核对，很多闷亏完全可以提前绕开。</p>
+        <p>先翻开现行法规画下的硬底线。</p>
+        <p>2022年1月1日施行的《家用汽车产品修理更换退货责任规定》（新版汽车三包）写得很直白，家用汽车三包有效期最低2年或50,000公里，包修期最低3年或60,000公里，以先到者为准。在三包有效期内，动力电池因质量问题累计更换2次后仍无法正常使用的，车主依法有权主张退换车。</p>
+        <p>交通运输部2023年修正的《机动车维修管理规定》第5条同样白纸黑字，托修方有权自主选择维修经营者，除厂家履行缺陷汽车产品召回和汽车质量三包责任外，任何单位和个人不得强制或变相强制指定维修经营者。</p>
+        <p>到了2026年，针对动力电池售后的三条新规更把尺度收紧了。</p>
+        <p>2026年4月1日，工信部等6部门《新能源汽车废旧动力电池回收和综合利用管理暂行办法》（部令第73号）正式施行，明确确立“先检后修、能修不换、最小单元修复”原则。</p>
+        <p>2026年6月，商务部等9部门印发《关于培育壮大汽车后市场消费若干措施的通知》（商消费函〔2026〕145号），再次重申不得限制消费者自主选择维保企业、不得以此拒绝履行三包责任，同时引导整车和电池企业开放维修技术授权，鼓励“以修代换”。</p>
+        <p>2026年7月1日，新版强制性国家标准《电动汽车安全要求》（GB 18384-2025）与《电动汽车用动力蓄电池安全要求》（GB 38031-2025）也正式实施。</p>
+        <p>法规写得这么清楚，现实车间里摩擦怎么反而变多了？</p>
+        <p>两条错位叠加在了一起。</p>
+        <p>第一条是技术结构错位。燃油车时代，发动机和变速箱零件高度标准化，社会修理厂拿扳手就能拆修。近年不少新能源车为了拉高能量密度和空间利用率，上了CTB或CTC电池车身一体化设计，电芯高度封装，拆开单修的技术门槛和气密绝缘检测成本陡增。</p>
+        <p>第二条是合同层级错位。很多车企宣传的“终身质保”属于购车合同之外的商业增信条款，和法定三包分属两张纸，里面往往捆绑了首任非营运车主、年度里程上限、全程回授权店保养等前置条件。一旦双方把商业附加条件和法定三包混成一锅粥，扯皮就跟着来了。</p>
+        <p>拆到这一步，得先蹲下来看看三方各自的真实账本，别急着贴好人坏人标签。</p>
+        <p>先看车企与授权4S店。</p>
+        <p>动力电池属于高压系统，对拆包保持谨慎有客观安全原因。非授权门店如果气密性复测、绝缘恢复或电芯均衡匹配做糙了，后面引发热失控，承受品牌声誉反噬和舆论追责的终究是车企。单从门店工时账看，技师花半天拆检单个模组，既要扛二次返修风险，利润核算也不如按厂家流程整包更换干脆。</p>
+        <p>不过越过安全边界之后，动作很容易变形。</p>
+        <p>没有直接因果证据，仅凭车主在外部合规门店换过一次空调滤芯或刹车片，就全部取消动力系统质保，这就是典型越界。明知只是个别电芯或外部附件故障，却不出具加盖公章的书面诊断报告，只给一张整包报价单，同样站不住脚。更隐蔽的一块在电池健康度（SOH），测算算法和后台日志全锁在服务器端，车主在临期争议里很难拿到对等核验权。</p>
+        <p>好在2026年多起司法裁判已经给出清晰风向，仅因未在4S店做常规保养便取消终身质保缺乏合理依据，因果关系的举证责任正被推回经营者一侧。</p>
+        <p>再看保险公司与独立维修厂。</p>
+        <p>新能源汽车出险率和案均赔付长期高于同价位燃油车，保司的赔付率压力是实打实的。商业车损险虽然已经覆盖三电系统，但车险精算底线只保外部碰撞、火灾、涉水这类突发性意外事故，绝不兜底车辆自身的设计制造缺陷或自然老化衰减。把质量缺陷全塞进车险赔付池，涨价买单的终究还是全体车主续保保费。</p>
+        <p>问题出在中间模糊地带。</p>
+        <p>遇到起火或底盘受损、原因一时难切割时，如果理赔端只口头丢一句“疑似质量问题”就搁置，既不出书面说明，也不按《保险法》第60条先按合同赔付再向责任方行使代位求偿权，车主就会被晾在车企和保司互踢皮球的真空里。</p>
+        <p>独立维修厂也两头受气。正规连锁门店想接新能源维保单，却卡在原厂诊断协议加密和技术资料不开放；少数无高压维修资质的小作坊贸然拆包，又确实给行业留了安全隐患。</p>
+        <p>再翻回普通车主自己的账本。</p>
+        <p>大家买新能源图省油钱，看到4S店常规保养贵一截，去外面正规连锁省几百块工时费再正常不过。可实际用车里有两个高频漏勺。</p>
+        <p>一个是提车签字时没把法定三包期和商业终身质保拆开看，年度里程上限、过户失效、易损件豁免全凭销售口头一句话。</p>
+        <p>另一个是去外部门店保养完，既没核对对方有没有机动车维修备案资质，也没要加盖公章的明细工单、正规发票和配件合格证。真到后面需要证明“电池故障和这次外修无关”时，手里拿不出完整证据链，维权成本瞬间拉高几倍。</p>
+        <blockquote><p>动力电池维修争议的真正分歧，卡在高压安全责任、封闭数据权限与售后利润分配三者之间，行业还没立起透明可核验的定价与举证机制。</p></blockquote>
+        <p>投资里常讲安全边际，绝不把家庭资产底线押在对方的口头乐观承诺上，只认最坏情况下白纸黑字的契约与留痕。把这套账本放回买车、养车和续保上，照着下面这5步提前把漏洞堵住，能省下大把扯皮精力。</p>
+        <div class="checklist-box">
+          <h3>新能源三电质保与理赔 5 步自查卡</h3>
+          <div class="sub">2026最新法规口径 · 可直接逐项勾选核对</div>
+          <ul class="chk-list">
+          <li><label><input type="checkbox"><span>买车抄清两张纸：把法定三包凭证（最低3年/6万公里）与终身质保附加条款分开拍照存档，口头承诺不算数</span></label></li>
+          <li><label><input type="checkbox"><span>外修必留三件套：去正规备案门店做常规保养，每次收齐明细工单、正规发票、配件合格证与型号记录</span></label></li>
+          <li><label><input type="checkbox"><span>故障先检要盖章：遇续航骤降或托底，按2026年4月新规主张先检后修、最小单元修复，索要盖章书面诊断单</span></label></li>
+          <li><label><input type="checkbox"><span>理赔全转书面留痕：属碰撞、火灾、涉水等意外事故，依合同与《保险法》第60条书面沟通先行赔付及代位求偿</span></label></li>
+          <li><label><input type="checkbox"><span>第5年预留残值垫：用车满5至8年出保前，续保核清车损险三电保额与免赔，大修前把整车残值一起算进总账</span></label></li>
+          </ul>
+          <div class="chk-progress">已核对 0 / 5 项</div>
+        </div>
+        <p>第一步，买车抄清两张纸。提车签字前拿手机把《三包凭证》上的法定包修底线（最低3年或60,000公里）和“终身质保”附加协议分开拍齐存档。凡是没写进正式合同里的销售口头承诺，一律按零安全边际算。</p>
+        <p>第二步，外修必收三件套。选择授权店以外的机构做日常保养，先确认对方具备正规机动车维修备案资质，每次结账留齐三样凭证，包括明细工单、正规发票、配件合格证及品牌型号记录。这三张纸平时不占地方，真遇争议时就是切割因果关系的硬凭据。</p>
+        <p>第三步，遇损先检要盖章。碰到续航骤降或托底异响，先分清属于外部碰撞涉水等意外事故，还是电芯自身故障与正常衰减。无论哪一类，都可以对照2026年4月1日施行的最小单元修复新规，主张先检后修、能修不换，并要求维修方出具加盖公章的书面诊断报告，别只听口头一句“必须换整包”就签字。</p>
+        <p>第四步，理赔全部转书面。涉及碰撞、火灾或涉水意外却遇到定损分歧时，保持冷静，请相关机构出具载明具体合同条款依据的书面答复。责任明确属车损险覆盖意外的，依据合同条款和《保险法》第60条沟通先行赔付与后续代位求偿；对电池健康度（SOH）单方后台结果存疑的，可在必要时通过调解组织或司法程序申请中立第三方检测鉴定机构核验。</p>
+        <p>第五步，第5年起预留残值垫。新能源车开进第5至第8年，过保和电池衰减概率会自然抬升。与其等天价报价单砸下来临时慌神，不如提前在家庭账本里留一小笔车辆养护应急备付金，每次续保车损险时重点核对保额、免赔与三电责任边界；若碰到二三线小众电池厂停产等尾部风险，大修前一定把整车当前残值并进总账里算清再做决定。</p>
+        <p>2026年这一轮新能源电池售后风波，其实是行业从拼销量转向拼规则的必经一关。</p>
+        <p>真正有底气的售后体系，靠的是透明报价、开放合规技术授权和盖章诊断单留住老车主，靠几行排他小字锁不住人心。对咱们普通家庭车主来说，看懂法定底线、随手留好3张凭证，把安全边际攥在自己手里，比事后满世界找人评理管用得多。</p>
+        <p>你买车或平时保养时，听过“去外面保养就不保三电”这类口头提醒吗？评论区直接回 <strong>1（听过）</strong> 或 <strong>2（没听过）</strong>，顺手把上面那张自查卡存下来，转给身边开新能源车的朋友备个底。</p>
+        <div class="refs"><strong>主要法规来源：</strong>《家用汽车产品修理更换退货责任规定》（新版汽车三包）；交通运输部《机动车维修管理规定》第5条；工信部等6部门部令第73号（2026年4月1日施行）；商务部等9部门商消费函〔2026〕145号；GB 18384-2025 / GB 38031-2025；《中华人民共和国保险法》第60条。</div>
+    <div class="cta-band">
+      <div class="txt">顺手盘点全家保障缺口与年度固定保费？打开免费本地计算工具测算。</div>
+      <a class="btn" href="../#/insurance">打开家庭保障智能规划器 →</a>
+    </div>
+    <div class="more-box">
+      <h3>更多保险与车险实务文章</h3>
+      <div class="more-links">
+          <a href="./auto-subsidy-2027.html">燃油车退出国补，2027首购新能源也能补1.3万<span class="mdate">2026-12-30</span></a>
+          <a href="./chechuan-tax-2027.html">2027年1月1日取消免税，插混增程老车主也要缴车船税了<span class="mdate">2026-12-27</span></a>
+          <a href="./maextro-recall-insurance.html">尊界召回 25,321 辆：制动终身质保与车险赔付边界<span class="mdate">2026-12-24</span></a>
+          <a href="./special-clinic-insurance.html">医院没给 VIP 服务、发票却印了“特需”→保司直接整案拒赔<span class="mdate">2026-11-22</span></a>
+      </div>
+    </div>
+  </article>
+  <p class="site-foot">免责声明：本文基于公开法规、公告及行业通用机制整理，仅供教育与保单自查参考，不构成任何投资、法律、保险建议或收益承诺。具体理赔、质保与税务标准请以官方最新文件及正式合同条款为准。</p>
+</main>
+<script>
+  window.addEventListener("scroll", function () {
+    var d = document.documentElement;
+    var pct = d.scrollHeight > window.innerHeight ? (d.scrollTop / (d.scrollHeight - window.innerHeight)) * 100 : 0;
+    var bar = document.getElementById("rbar");
+    if (bar) bar.style.width = Math.min(100, Math.max(0, pct)) + "%";
+  }, { passive: true });
+  document.querySelectorAll(".chk-list").forEach(function (ul) {
+    var boxes = ul.querySelectorAll("input[type=checkbox]");
+    var label = ul.parentElement.querySelector(".chk-progress");
+    function sync() {
+      var n = 0;
+      boxes.forEach(function (b) { if (b.checked) n++; });
+      if (label) label.textContent = "已核对 " + n + " / " + boxes.length + " 项";
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", sync); });
+    sync();
+  });
+</script>
+</body>
+</html>

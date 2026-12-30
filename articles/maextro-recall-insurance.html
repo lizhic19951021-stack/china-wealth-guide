@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尊界召回 25,321 辆：制动终身质保与车险赔付边界｜中国财富管理指南 · 保险专栏</title>
+<meta name="description" content="三部门通报踏板支架结构强度设计问题并备案召回 25,321 辆。拆开“制动终身质保”行业通用 3 道门槛，以及召回前出险走车险代位追偿与次年 NCD 涨价的隐藏账。">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f5f6f5; --surface: #fdfdfc; --surface-2: #f0f1ef;
+    --ink: #1b2129; --ink-2: #4a535e; --muted: #7b828a;
+    --line: #e2e3de; --line-strong: #c9cbc4;
+    --brand: #1d3a5f; --brand-soft: #e8edf3;
+    --gold: #9a7a24; --gold-strong: #7f6316; --gold-soft: #f4eeda;
+    --shadow: 0 1px 2px rgba(20,28,40,.05), 0 6px 20px rgba(20,28,40,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #0f1216; --surface: #171b21; --surface-2: #1e232a;
+      --ink: #edeeea; --ink-2: #b6bcc3; --muted: #8b9198;
+      --line: #2a2f36; --line-strong: #3a404a;
+      --brand: #7fa8d6; --brand-soft: #1c2836;
+      --gold: #cfa94e; --gold-strong: #dfc077; --gold-soft: #2a2414;
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    font-size: 16px; line-height: 1.85;
+  }
+  .serif { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+  a { color: var(--brand); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 860px; margin: 0 auto; padding: 0 20px; height: 54px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand-mark { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  .brand-mark:hover { text-decoration: none; }
+  .seal {
+    display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 4px;
+    background: var(--brand); color: var(--bg); font-size: 12px; font-weight: 700;
+  }
+  .nav-back { display: flex; gap: 10px; font-size: 13.5px; }
+  .nav-back a {
+    color: var(--ink-2); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line);
+    background: var(--surface); white-space: nowrap;
+  }
+  .nav-back a:hover { border-color: var(--brand); color: var(--brand); text-decoration: none; }
+  .progress-bar { position: fixed; top: 54px; left: 0; height: 2px; width: 0%; background: var(--gold); z-index: 45; transition: width .1s linear; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 34px 20px 64px; }
+  .article-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 36px 40px 42px; box-shadow: var(--shadow);
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 20px 12px 48px; }
+    .article-card { padding: 24px 18px 28px; border-radius: 10px; }
+    .nav-back .hide-sm { display: none; }
+  }
+  .meta-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+  .cat-pill {
+    display: inline-block; padding: 2px 10px; border-radius: 99px; font-weight: 700;
+    background: var(--gold-soft); color: var(--gold-strong); font-size: 12px; letter-spacing: .04em;
+  }
+  h1 { font-size: clamp(23px, 3.6vw, 31px); line-height: 1.34; margin: 0 0 14px; color: var(--ink); font-weight: 700; }
+  .lead-box {
+    margin: 0 0 26px; padding: 14px 18px; border-left: 3px solid var(--gold);
+    background: var(--gold-soft); border-radius: 0 8px 8px 0; font-size: 14.5px; color: var(--ink);
+    line-height: 1.75;
+  }
+  .kpi-row {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0 26px;
+  }
+  @media (max-width: 520px) { .kpi-row { grid-template-columns: 1fr; } }
+  .kpi {
+    background: var(--brand-soft); border: 1px solid var(--line); border-top: 2px solid var(--gold);
+    border-radius: 8px; padding: 14px 12px; text-align: center;
+  }
+  .kpi .v { font-size: 21px; font-weight: 700; color: var(--brand); font-family: Georgia, serif; }
+  .kpi .k { font-size: 12.5px; color: var(--ink-2); margin-top: 4px; line-height: 1.45; }
+  h2 {
+    font-size: 19px; line-height: 1.4; margin: 34px 0 14px; padding-bottom: 8px;
+    border-bottom: 1px solid var(--line); color: var(--ink); display: flex; align-items: center; gap: 10px;
+  }
+  h2 .num-tag {
+    display: inline-block; background: var(--brand); color: var(--bg);
+    font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 4px;
+    font-family: Georgia, serif; letter-spacing: .06em; flex-shrink: 0;
+  }
+  p { margin: 0 0 16px; color: var(--ink-2); text-align: justify; }
+  p strong { color: var(--ink); }
+  blockquote {
+    margin: 24px 0; padding: 16px 20px; background: var(--surface-2);
+    border-left: 3px solid var(--brand); border-radius: 0 8px 8px 0;
+    color: var(--ink); font-weight: 600; line-height: 1.8;
+  }
+  blockquote p { margin: 0; color: var(--ink); }
+  .table-scroll { overflow-x: auto; margin: 18px 0 24px; }
+  table {
+    border-collapse: collapse; width: 100%; min-width: 500px; font-size: 14px; line-height: 1.65;
+    border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface);
+  }
+  thead th { background: var(--surface-2); color: var(--ink); text-align: left; padding: 10px 12px; font-weight: 700; border-bottom: 1px solid var(--line-strong); }
+  tbody td { padding: 10px 12px; color: var(--ink-2); border-top: 1px solid var(--line); vertical-align: top; }
+  tbody tr:hover { background: var(--brand-soft); }
+  .case-box {
+    margin: 18px 0; padding: 16px 18px; background: var(--surface-2);
+    border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0;
+  }
+  .case-box h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--ink); }
+  .case-box p { margin: 0; font-size: 14.5px; }
+  .checklist-box {
+    margin: 26px 0; padding: 20px 22px; background: var(--surface-2);
+    border: 1px solid var(--line-strong); border-top: 3px solid var(--gold); border-radius: 10px;
+  }
+  .checklist-box h3 { margin: 0 0 4px; font-size: 16px; color: var(--ink); }
+  .checklist-box .sub { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+  .chk-list { list-style: none; margin: 0; padding: 0; }
+  .chk-list li { margin-bottom: 8px; }
+  .chk-list label {
+    display: flex; gap: 10px; align-items: flex-start; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 7px;
+    padding: 9px 12px; font-size: 14px; color: var(--ink-2); line-height: 1.65;
+  }
+  .chk-list input { accent-color: var(--brand); margin-top: 5px; flex-shrink: 0; }
+  .chk-progress { font-size: 12.5px; color: var(--gold-strong); font-weight: 700; margin-top: 10px; }
+  .refs {
+    margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); line-height: 1.75;
+  }
+  .cta-band {
+    margin-top: 30px; padding: 18px 20px; border-radius: 10px;
+    background: var(--brand-soft); border: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .cta-band .txt { font-size: 14px; color: var(--ink); }
+  .cta-band .btn {
+    display: inline-block; padding: 8px 16px; border-radius: 7px;
+    background: var(--brand); color: var(--bg); font-size: 13.5px; font-weight: 700;
+    text-decoration: none; white-space: nowrap;
+  }
+  .cta-band .btn:hover { filter: brightness(1.08); text-decoration: none; }
+  .more-box { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .more-box h3 { margin: 0 0 10px; font-size: 15px; color: var(--ink); }
+  .more-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .more-links a {
+    display: block; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--surface-2); font-size: 13.5px; color: var(--ink); line-height: 1.5;
+  }
+  .more-links a:hover { border-color: var(--brand); color: var(--brand); text-decoration: none; }
+  .more-links .mdate { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .site-foot { margin-top: 24px; font-size: 12px; color: var(--muted); line-height: 1.7; text-align: center; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand-mark serif" href="../#/">
+      <span class="seal">富</span>
+      <span>中国财富管理指南</span>
+    </a>
+    <nav class="nav-back" aria-label="返回导航">
+      <a href="../#/insurance">← 返回保险频道</a>
+      <a class="hide-sm" href="../#/tools">计算工具</a>
+    </nav>
+  </div>
+</header>
+<div class="progress-bar" id="rbar"></div>
+<main class="wrap">
+  <article class="article-card">
+    <div class="meta-top">
+      <span class="cat-pill">汽车召回 · 车险理赔</span>
+      <span>2026-12-24</span>
+      <span>约 4 分钟阅读</span>
+      <span>作者：梅森li / 彪子</span>
+    </div>
+    <h1 class="serif">尊界召回 25,321 辆：制动终身质保与车险赔付边界</h1>
+    <div class="lead-box">三部门通报踏板支架结构强度设计问题并备案召回 25,321 辆。拆开“制动终身质保”行业通用 3 道门槛，以及召回前出险走车险代位追偿与次年 NCD 涨价的隐藏账。</div>
+        <div class="kpi-row">
+          <div class="kpi"><div class="v">25,321辆</div><div class="k">备案召回总量<br>编号 S2026M0153I</div></div>
+          <div class="kpi"><div class="v">+2年</div><div class="k">整车零部件包修延长<br>须核清起算时点</div></div>
+          <div class="kpi"><div class="v">20,000</div><div class="k">App 积分代步补偿<br>需查商城现金折算价</div></div>
+        </div>
+        <p>干了9年主机厂和车险风控，我看完尊界12月19日那份 <strong>25,321辆</strong> 的召回补偿，先给直白判断，硬件整改算及时止损，可「制动系统终身质保」还算不上真给你兜底。</p>
+        <p>决定车主权益厚不厚的，全看签《召回确认书》之前，有没有把3行合同边界问成白纸黑字。</p>
+        <p>先把官方已经砸实的硬事实摆出来。12月19日，工信部、中央网信办、市场监管总局三部门联合调查组公布了结果。</p>
+        <p>尊界 V800 踏板支架断裂发生在销轴孔处，断口符合常温下的瞬时过载断裂特征。</p>
+        <p>根因是同平台其他车型方案修改时，江淮汽车未充分评估结构变化对支架承载能力的影响，属于支架结构强度设计问题。制造工艺、装配质量、系统适配、环境与老化等其他因素已经排除。</p>
+        <p>同一天，江淮汽车在国家市场监督管理总局备案召回，编号 <strong>S2026M0153I</strong>，合计 <strong>25,321辆</strong>。</p>
+        <p>尊界 S800 共 <strong>21,161辆</strong>（2025年4月21日至2026年9月27日生产）。</p>
+        <p>尊界 V800 共 <strong>3,667辆</strong>（2026年7月3日至2026年10月7日生产），尊界 V680 共 <strong>493辆</strong>（2026年7月22日至2026年10月5日生产）。</p>
+        <p>官方同步给了4件套方案。免费更换优化后的制动踏板总成，免费上门取送车，赠送 <strong>20,000</strong> App 积分作为代步补偿，提供制动系统终身质保，并将整车零部件包修期延长 <strong>2年</strong>。</p>
+        <p>站在主机厂的角度，我先替车企说句公道话。</p>
+        <p>同平台复用踏板总成是全行业通行的工程做法。重开一套模具加上台架疲劳耐久验证，周期动辄以月计算。</p>
+        <p>赶上市节点时，很多项目团队会默认老方案成熟，微调一下问题不大。</p>
+        <p>三部门把话挑明了。核心安全件改一个孔位、变一点力臂，载荷路径就变了。省掉充分校核，后期付出的声誉和召回成本高得多。</p>
+        <p>从这一点看，尊界这次认账、换件、加送权益，比捂嘴推责的车企强出不止一截。</p>
+        <p>但换回车主和车险风控的椅子上，这笔权益账得往深处多算两层。</p>
+        <p>第一层是制动系统终身质保的行业通用边界。</p>
+        <p>截至目前，公开通报里只写了这8个字，具体免责细则以官方《召回确认书》和授权用户中心条款为准。</p>
+        <p>按我这9年在行业里见过的终身质保合同惯例，有3道门槛几乎年年引发售后扯皮。</p>
+        <p>一道是首任车主绑定。二手过户后权益还留不留，直接影响百万级豪车 <strong>3年</strong> 后的残值。</p>
+        <p>另一道是保养路径。是否要求终身在授权用户中心保养，换一次非原厂刹车片或刹车油，会不会影响支架和总成权益。</p>
+        <p>还有一道是范围拆解。踏板总成、支架、液压管路、卡钳、制动盘片和电子助力模块之间，易损件怎么剔除，必须写清。</p>
+        <p>第二层是普通车主最容易漏掉的车险理赔账。</p>
+        <p>召回完成之前万一真发生踏板断裂导致的追尾或剐蹭，报商业车险以后，保险公司常规先按事故责任赔付车损和三者，再评估是否向缺陷责任方追偿。</p>
+        <p>代位追偿取证耗精力，而且当年出险记录很可能拉高次年商业险无赔款优待系数（NCD）和续保保费。</p>
+        <p>百万级车型零整比本来就高。一旦多出一条出险记录，未来 <strong>3年</strong> 累计多掏的保费和停驶代步成本，就得拿 <strong>20,000</strong> App 积分的实际商城现金折算价去对照，看看够覆盖几天打车开销。</p>
+        <p>还有个细节值得多留个心眼。</p>
+        <p>公告给了免费上门取送车，省了车主时间。交付之前最好当面拍一圈车身环视、里程表和仪表盘无故障码的视频，取送交接单上签清时间与车况。</p>
+        <p>去授权中心办召回换件时，建议截屏留着这4句话，当场问清并留书面记录。</p>
+        <p>第一句，确认车架号是否在 <strong>S2026M0153I</strong> 批次内，换上去的新总成是不是优化后的新件号，务必索要盖章或电子正式维修工单。</p>
+        <p>第二句，把制动系统终身质保的适用条款要到手，问清首任车主限制、二手过户是否失效、异地或第三方换易损件是否影响总成质保。</p>
+        <p>第三句，问清整车零部件包修期延长 <strong>2年</strong> 是否在原厂整车包修期届满后顺延起算，避免和法定三包期重合，并确认是否含三电系统、剔除哪些易损件。</p>
+        <p>第四句，打开 App 当场查一眼 <strong>20,000</strong> 积分的真实兑换比例、有效期，能不能折抵代步券或保养工时。</p>
+        <p>车企犯错之后，车主签字前盯紧大字里的「终身」，顺手也把小字里的免责边界核明白，权益才算真正落了袋。</p>
+        <p>尊界这批车如果把上述细则公开写进正式通知书，把 <strong>20,000</strong> 积分和权益转让规则摊在阳光下，这份补偿方案就硬气多了。</p>
+        <p>你买车或者遇过召回时，最在意现金或积分补偿，还是终身质保？评论区打「现金」或「质保」两个字就行，顺手转给准备买车或者刚提车的朋友和车友群提个醒。</p>
+        <div class="checklist-box">
+          <h3>办理召回换件前必问 4 句话</h3>
+          <div class="sub">建议当场索要书面工单与条款留痕</div>
+          <ul class="chk-list">
+          <li><label><input type="checkbox"><span>确认车架号是否在 <strong>S2026M0153I</strong> 批次内，换上的新总成是否为优化后新件号，索要盖章或电子维修工单。</span></label></li>
+          <li><label><input type="checkbox"><span>索要制动系统终身质保正式条款，问清首任车主限制、二手过户是否失效、异地或第三方换易损件影响范围。</span></label></li>
+          <li><label><input type="checkbox"><span>核清整车零部件包修期延长 <strong>2年</strong> 是否在原厂包修届满后顺延起算，是否包含三电及剔除哪些易损件。</span></label></li>
+          <li><label><input type="checkbox"><span>打开 App 核查 <strong>20,000</strong> 积分的真实兑换比例、有效期及能否折抵代步券或保养工时。</span></label></li>
+          </ul>
+          <div class="chk-progress">已核对 0 / 4 项</div>
+        </div>
+        <div class="refs"><strong>主要来源：</strong>工信部、中央网信办、市场监管总局三部门2026年12月19日联合调查结果；国家市场监督管理总局召回备案 S2026M0153I。实际权益以官方正式《召回确认书》为准。</div>
+    <div class="cta-band">
+      <div class="txt">顺手盘点全家保障缺口与年度固定保费？打开免费本地计算工具测算。</div>
+      <a class="btn" href="../#/insurance">打开家庭保障智能规划器 →</a>
+    </div>
+    <div class="more-box">
+      <h3>更多保险与车险实务文章</h3>
+      <div class="more-links">
+          <a href="./ev-battery-warranty.html">新能源车坏1颗电芯逼换整包，外修1次取消终身质保？<span class="mdate">2026-12-29</span></a>
+          <a href="./auto-subsidy-2027.html">燃油车退出国补，2027首购新能源也能补1.3万<span class="mdate">2026-12-30</span></a>
+          <a href="./chechuan-tax-2027.html">2027年1月1日取消免税，插混增程老车主也要缴车船税了<span class="mdate">2026-12-27</span></a>
+          <a href="./special-clinic-insurance.html">医院没给 VIP 服务、发票却印了“特需”→保司直接整案拒赔<span class="mdate">2026-11-22</span></a>
+      </div>
+    </div>
+  </article>
+  <p class="site-foot">免责声明：本文基于公开法规、公告及行业通用机制整理，仅供教育与保单自查参考，不构成任何投资、法律、保险建议或收益承诺。具体理赔、质保与税务标准请以官方最新文件及正式合同条款为准。</p>
+</main>
+<script>
+  window.addEventListener("scroll", function () {
+    var d = document.documentElement;
+    var pct = d.scrollHeight > window.innerHeight ? (d.scrollTop / (d.scrollHeight - window.innerHeight)) * 100 : 0;
+    var bar = document.getElementById("rbar");
+    if (bar) bar.style.width = Math.min(100, Math.max(0, pct)) + "%";
+  }, { passive: true });
+  document.querySelectorAll(".chk-list").forEach(function (ul) {
+    var boxes = ul.querySelectorAll("input[type=checkbox]");
+    var label = ul.parentElement.querySelector(".chk-progress");
+    function sync() {
+      var n = 0;
+      boxes.forEach(function (b) { if (b.checked) n++; });
+      if (label) label.textContent = "已核对 " + n + " / " + boxes.length + " 项";
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", sync); });
+    sync();
+  });
+</script>
+</body>
+</html>

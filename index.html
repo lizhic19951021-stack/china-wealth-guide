@@ -350,6 +350,47 @@
     .prod a { justify-self: start; }
   }
 
+  /* ── 保险专栏文章库与子导航 ── */
+  .ins-subnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+  .ins-subnav button {
+    border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2);
+    border-radius: 99px; padding: 5px 14px; font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  .ins-subnav button:hover { border-color: var(--brand); color: var(--brand); }
+  .art-toolbar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; justify-content: space-between; margin: 14px 0 18px; }
+  .art-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .art-pill {
+    border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2);
+    border-radius: 99px; padding: 5px 13px; font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  .art-pill:hover { border-color: var(--brand); color: var(--ink); }
+  .art-pill.active { background: var(--brand); color: var(--bg); border-color: var(--brand); font-weight: 600; }
+  .art-search {
+    min-width: 210px; max-width: 300px; flex: 1; padding: 7px 12px; font-size: 13.5px;
+    border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--ink);
+  }
+  .art-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); margin-bottom: 14px; }
+  .art-card {
+    display: flex; flex-direction: column; justify-content: space-between;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 11px;
+    padding: 18px 20px; text-decoration: none; color: inherit; box-shadow: var(--shadow);
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .art-card:hover { transform: translateY(-2px); border-color: var(--brand); }
+  .art-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+  .art-cat { display: inline-block; padding: 1px 8px; border-radius: 99px; font-weight: 700; font-size: 11.5px; background: var(--gold-soft); color: var(--gold-strong); }
+  .art-cat.auto { background: var(--brand-soft); color: var(--brand); }
+  .art-cat.policy { background: var(--surface-2); color: var(--ink-2); }
+  .art-card h4 { margin: 0 0 8px; font-size: 16px; line-height: 1.45; color: var(--ink); }
+  .art-card p { margin: 0 0 12px; font-size: 13.5px; line-height: 1.65; color: var(--ink-2); }
+  .art-go { font-size: 13px; font-weight: 700; color: var(--brand); margin-top: auto; }
+  .art-empty { display: none; padding: 20px; text-align: center; color: var(--muted); font-size: 14px; border: 1px dashed var(--line-strong); border-radius: 10px; }
+  .btn-ghost {
+    border: 1px solid var(--line-strong); background: transparent; color: var(--ink-2);
+    border-radius: 6px; padding: 5px 12px; font-size: 12.5px; cursor: pointer; font-family: inherit;
+  }
+  .btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
+
   /* ── 页脚 ── */
   footer { margin-top: 56px; border-top: 1px solid var(--line); background: var(--surface); padding: 38px 0 46px; font-size: 13.5px; color: var(--ink-2); }
   footer h5 { margin: 0 0 10px; font-size: 14px; color: var(--ink); }
@@ -488,7 +529,7 @@
       <a class="card link-card" href="#/retire"><div class="kicker serif">频道 04</div><h4>退休养老</h4><p>养老三支柱、个人养老金税优、延迟退休与退休测算。</p><p class="go">进入频道 →</p></a>
       <a class="card link-card" href="#/property"><div class="kicker serif">频道 05</div><h4>房地产</h4><p>房贷计算、等额本息 vs 等额本金、租售比与置换策略。</p><p class="go">进入频道 →</p></a>
       <a class="card link-card" href="#/legacy"><div class="kicker serif">频道 06</div><h4>财富传承</h4><p>民法典继承规则、遗嘱六种形式、家族信托与保险金信托。</p><p class="go">进入频道 →</p></a>
-      <a class="card link-card" href="#/insurance"><div class="kicker serif">频道 07</div><h4>保险保障</h4><p>四大基础险种、家庭保障智能规划器与产品库、增额终身寿。</p><p class="go">进入频道 →</p></a>
+      <a class="card link-card" href="#/insurance"><div class="kicker serif">频道 07</div><h4>保险保障</h4><p>已收录 5 篇原创保险/车险长文与 2 篇政策专题、家庭保障规划器与产品库。</p><p class="go">进入频道 →</p></a>
       <a class="card link-card" href="#/education"><div class="kicker serif">频道 08</div><h4>教育规划</h4><p>体制内/国际/留学三条路线的成本与教育金测算。</p><p class="go">进入频道 →</p></a>
     </div>
 
@@ -911,10 +952,100 @@
     <div class="page-head">
       <div class="eyebrow serif">频道 07 · 保险保障</div>
       <h1 class="serif">先保障，后理财：<br>家庭资产负债表的地基</h1>
-      <p class="lede">保险解决的是「小概率、大损失」。配置顺序永远是：<strong>社保打底 → 四大基础险种补缺口 → 再谈储蓄型产品</strong>。倒过来配，是最常见也最贵的错误。</p>
+      <p class="lede">保险解决的是「小概率、大损失」。配置顺序永远是：<strong>社保打底 → 四大基础险种补缺口 → 再谈储蓄型产品</strong>。倒过来配，是最常见也最贵的错误。下方已汇集梅森原创车险、新能源三电质保与医疗理赔深度文章。</p>
+      <div class="ins-subnav" aria-label="保险频道快捷跳转">
+        <button type="button" data-jump="ins-articles">📚 深度专栏文章 (7)</button>
+        <button type="button" data-jump="ins-auto">🚗 车险与三电避坑</button>
+        <button type="button" data-jump="ins-basics">四大基础险种</button>
+        <button type="button" data-jump="ins-planner">🧮 家庭保障规划器</button>
+        <button type="button" data-jump="ins-gap">保额缺口计算器</button>
+        <button type="button" data-jump="ins-products">产品库</button>
+      </div>
     </div>
 
-    <h2 class="serif">四大基础险种</h2>
+    <div id="ins-articles">
+      <h2 class="serif">📚 梅森深度专栏 · 保险与车险实务文章库</h2>
+      <p>结合 9 年主机厂与车险风控实操，拆解新能源三电质保、车船税与国补、医疗险特需拒赔等高频真实难题。点击卡片直达清爽阅读版（支持夜间模式与自查清单勾选）。</p>
+      <div class="art-toolbar">
+        <div class="art-pills" role="tablist" aria-label="文章分类筛选">
+          <button type="button" class="art-pill active" data-cat="all">全部 (7)</button>
+          <button type="button" class="art-pill" data-cat="auto">新能源车险与三电 (3)</button>
+          <button type="button" class="art-pill" data-cat="family">家庭医疗与理赔 (2)</button>
+          <button type="button" class="art-pill" data-cat="policy">延伸政策专题 (2)</button>
+        </div>
+        <input id="ins-art-search" class="art-search" type="search" placeholder="搜索：电芯、车船税、特需、国补、召回…">
+      </div>
+      <div class="art-grid" id="ins-art-grid">
+        <a class="art-card" href="./articles/ev-battery-warranty.html" data-cat="auto" data-kw="新能源 电池 电芯 整包 终身质保 外修 脱保 三包 最小单元修复 车损险 代位求偿">
+          <div>
+            <div class="art-meta"><span class="art-cat auto">新能源车险 · 三电质保</span><span>2026-12-29</span><span>原创长文</span></div>
+            <h4 class="serif">新能源车坏1颗电芯逼换整包，外修1次取消终身质保？</h4>
+            <p>拆解法条底线（部令第73号/商消费函145号）：法定3年/6万km三包与商业终身质保边界、外修3凭证与车损险代位求偿5步自查。</p>
+          </div>
+          <span class="art-go">阅读全文 →</span>
+        </a>
+        <a class="art-card" href="./articles/auto-subsidy-2027.html" data-cat="auto" data-kw="2027 国补 燃油车 新能源 报废 置换 首购 1.3万 购置税 车损险 开票价">
+          <div>
+            <div class="art-meta"><span class="art-cat auto">购车政策 · 车损保额</span><span>2026-12-30</span><span>原创长文</span></div>
+            <h4 class="serif">燃油车退出国补，2027首购新能源也能补1.3万</h4>
+            <p>发改环资〔2026〕1897号落地：三档补贴比例对照表、含税开票价与商业车损险保额联动避坑，附跨年5步自查卡。</p>
+          </div>
+          <span class="art-go">阅读全文 →</span>
+        </a>
+        <a class="art-card" href="./articles/chechuan-tax-2027.html" data-cat="auto" data-kw="车船税 插混 增程 纯电 交强险 续保 代收 购置税 减半 2027">
+          <div>
+            <div class="art-meta"><span class="art-cat auto">车险税负 · 续保代收</span><span>2026-12-27</span><span>原创长文</span></div>
+            <h4 class="serif">2027年1月1日取消免税，插混增程老车主也要缴车船税了</h4>
+            <p>2026年第19号公告解析：覆盖存量老车与交强险代收机制、排量税额法定区间表、纯电继续0元及购置税1.5万封顶计算。</p>
+          </div>
+          <span class="art-go">阅读全文 →</span>
+        </a>
+        <a class="art-card" href="./articles/maextro-recall-insurance.html" data-cat="family" data-kw="尊界 召回 踏板 制动 终身质保 车险 代位追偿 NCD 保费 积分">
+          <div>
+            <div class="art-meta"><span class="art-cat">汽车召回 · 车险理赔</span><span>2026-12-24</span><span>热榜首答</span></div>
+            <h4 class="serif">尊界召回 25,321 辆：制动终身质保与车险赔付边界</h4>
+            <p>拆开“终身质保”行业3道常见门槛（首任/保养/易损件）与召回前出险走代位追偿拉高次年NCD保费的隐藏成本。</p>
+          </div>
+          <span class="art-go">阅读全文 →</span>
+        </a>
+        <a class="art-card" href="./articles/special-clinic-insurance.html" data-cat="family" data-kw="特需 医疗险 拒赔 发票 少儿 医保 判例 拆账 维权 保险法">
+          <div>
+            <div class="art-meta"><span class="art-cat">家庭医疗险 · 理赔维权</span><span>2026-11-22</span><span>原创长文</span></div>
+            <h4 class="serif">医院没给 VIP 服务、发票却印了“特需”→保司直接整案拒赔</h4>
+            <p>拆清公立医院账本、保司机器审单与两起公开法院拆账判例，附《保险法》第24条书面核定4句维权大白话。</p>
+          </div>
+          <span class="art-go">阅读全文 →</span>
+        </a>
+        <a class="art-card" href="./topic-20261129-biologics-jicai.html" data-cat="policy" data-kw="生物类似药 集采 医保 医疗险 用药 报销">
+          <div>
+            <div class="art-meta"><span class="art-cat policy">延伸专题 · 医保用药</span><span>2026-11-29</span><span>专题页</span></div>
+            <h4 class="serif">生物类似药首次联盟集采，家里这笔医疗账先算清</h4>
+            <p>关联家庭百万医疗险外购药与医院院内用药格局变化，帮有慢性病与大病保障需求的家庭先理顺报销边界。</p>
+          </div>
+          <span class="art-go">打开专题 →</span>
+        </a>
+        <a class="art-card" href="./topic-20261223-tax-deduction.html" data-cat="policy" data-kw="个税 专项附加扣除 2027 税筹 大病医疗 养老">
+          <div>
+            <div class="art-meta"><span class="art-cat policy">延伸专题 · 家庭税费</span><span>2026-12-23</span><span>专题页</span></div>
+            <h4 class="serif">2027 年个税专项附加扣除 12-31 确认与大病/养老衔接</h4>
+            <p>涵盖大病医疗扣除口径、夫妻20%对3%税率档分摊与三大常见互斥雷区，避免跨年白多交几千元税。</p>
+          </div>
+          <span class="art-go">打开专题 →</span>
+        </a>
+      </div>
+      <div class="art-empty" id="ins-art-empty">没有匹配的文章，换个关键词或点「全部」试试。</div>
+    </div>
+
+    <div id="ins-auto">
+      <h2 class="serif">🚗 车险与新能源三电避坑速查</h2>
+      <div class="card-grid">
+        <div class="card"><div class="kicker serif">避坑 01</div><h4>法定三包 ≠ 商业终身质保</h4><p>外修常规保养只要留齐<strong>备案工单 + 发票 + 配件合格证</strong>，车企不能无因果证据口头“一刀切脱保”。<a href="./articles/ev-battery-warranty.html">看详解 →</a></p></div>
+        <div class="card"><div class="kicker serif">避坑 02</div><h4>2027 续保单里的代收车船税</h4><p>插混/增程存量老车 2027 年起按排量由交强险一并代收，纯电动乘用车继续 <strong>0 元</strong>，别误以为保费乱涨。<a href="./articles/chechuan-tax-2027.html">看详解 →</a></p></div>
+        <div class="card"><div class="kicker serif">避坑 03</div><h4>国补资金 ≠ 车损险发票保额</h4><p>2027 新能源国补为购后直发资金；签单前把裸车成交价、装潢与开票额拆开写清，守住首年车损险理赔基线。<a href="./articles/auto-subsidy-2027.html">看详解 →</a></p></div>
+      </div>
+    </div>
+
+    <h2 class="serif" id="ins-basics">四大基础险种</h2>
     <div class="table-scroll">
       <table>
         <caption>家庭保障的四块积木（先大人后小孩，先支柱后其他）</caption>
@@ -935,7 +1066,7 @@
       <div class="card"><div class="kicker serif">进阶 三</div><h4>香港与境外保单</h4><p>分红演示 ≠ 保证收益，历史履行率要逐款核查；缴费涉及外汇合规；理赔与诉讼在境外进行。适合有真实跨境需求的家庭，而不是单纯追求演示利率。</p></div>
     </div>
 
-    <h2 class="serif">🧮 家庭保障智能规划器</h2>
+    <h2 class="serif" id="ins-planner">🧮 家庭保障智能规划器</h2>
     <p>面向三代五口的典型家庭（默认：30 岁 / 家庭年收入 30 万 / 房贷 100 万），三步生成全家「医疗 · 重疾 · 定寿」三层保障方案：<strong>录入家庭信息 → 自动测算各成员保额 → 产品库给出投保入口</strong>。修改任意数字，方案实时更新。</p>
     <div class="tool-grid" style="grid-template-columns:1fr">
       <div class="tool" id="fp-form">
@@ -952,7 +1083,7 @@
           <div><label for="fp-loan">房贷余额（万元）</label><input id="fp-loan" type="number" value="100" min="0"></div>
           <div><label for="fp-budget">家庭年保费预算（万元）</label><input id="fp-budget" type="number" value="2" min="0" step="0.1"></div>
         </div>
-        <div class="note">测算原则：双十原则 · 重疾 ≈ 年收入 × 3 · 定寿 = 负债 × 责任比例 + 年收入 × 5 · 意外 ≈ 年收入 × 3 · 父母以防癌医疗 + 意外替代重疾 · 10 岁以下儿童身故保额 ≤ 20 万</div>
+        <div class="note" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;"><span>测算原则：双十原则 · 重疾 ≈ 年收入 × 3 · 定寿 = 负债 × 责任比例 + 年收入 × 5 · 意外 ≈ 年收入 × 3 · 父母以防癌医疗 + 意外替代重疾 · 10 岁以下儿童身故保额 ≤ 20 万（保费按收入/负债动态缩放估算）</span><button type="button" class="btn-ghost" id="fp-reset">恢复默认示例</button></div>
 
         <h4 style="margin-top:20px">第二步 · 智能推荐方案（保额单位：万元）</h4>
         <div class="table-scroll">
@@ -962,12 +1093,12 @@
       </div>
     </div>
 
-    <h2 class="serif">第三步 · 产品库与投保入口</h2>
+    <h2 class="serif" id="ins-products">第三步 · 产品库与投保入口</h2>
     <p>按「医疗 → 重疾 → 定寿 → 意外」配置顺序整理的在售产品示例，点击右侧按钮直达承保页面。</p>
     <div class="prod-list" id="fp-products"></div>
     <div class="note">说明：① 方案总保额只统计给付型责任（重疾/身故/意外伤残），报销型医疗险不重复计入；② 预估年保费按标准案例（30 岁 / 50 万保额）粗算，实际以投保页面核保结果为准；③ 本工具测算结果仅供保障规划参考，具体保障内容、费率与核保结论以保险合同条款及保险公司承保页面为准。</div>
 
-    <h2 class="serif">🧮 保额缺口计算器</h2>
+    <h2 class="serif" id="ins-gap">🧮 保额缺口计算器</h2>
     <div class="tool-grid">
       <div class="tool">
         <h4>定期寿险保额缺口测算</h4>
@@ -1394,9 +1525,14 @@
     {name:"众安住院保2024", co:"众安财险", type:"补充医疗险", who:"本人/配偶/父母", fee:400, hi:"住院1万，弥补百万医疗免赔额", url:"https://gw.iyunbao.com/app/visitor/zyb/receptionlink/share.do?a=1&shareId=2ba462e27f270723bacb3bb29a93646c&shareType=rank&productId=201189&accountId=43896745&aSign=49024ab5358da8348390466bd3847b07&wareId=201189&pageCode=cp"},
     {name:"大地熊猫宝宝2号少儿门急诊保险", co:"大地财险", type:"补充医疗险", who:"子女", fee:800, hi:"门急诊3万，住院5万，弥补免赔额", url:"https://gw.iyunbao.com/app/visitor/zyb/receptionlink/share.do?a=1&shareId=2064bdb1119d41243fe5117294ed75fe&shareType=rank&productId=203621&accountId=43896745&aSign=49024ab5358da8348390466bd3847b07&wareId=203621&pageCode=cp"}
   ];
-  /* 标准案例下各成员年保费粗算（元） */
+  /* 标准案例基准保费与动态缩放（默认 30岁/年收15+15万/房贷100万 时精确对齐基准示例） */
   var BASE_FEE = {self:7710, spouse:7710, child:1530, mom:1290, dad:1290};
-
+  function adultEstFee(ci, term, base) {
+    /* 固定部分：医疗+意外约 460 元；重疾按 45 万基准约 5500 元；定寿按 135 万基准约 1750 元 */
+    var ciFee = ci > 0 ? Math.round((ci / 45) * 5500) : 0;
+    var termFee = term > 0 ? Math.round((term / 135) * 1750) : 0;
+    return Math.max(460, 460 + ciFee + termFee);
+  }
   function fpUpdate() {
     var incS = num("fp-inc-self"), incP = num("fp-inc-spouse"), loan = num("fp-loan");
     var ageChild = num("fp-age-child"), ageMom = num("fp-age-mom"), ageDad = num("fp-age-dad");
@@ -1407,12 +1543,14 @@
       if (age >= 60) return who + "已 " + age + " 岁：优先百万医疗/防癌险 + 意外，注意产品投保年龄上限";
       return who + "优先医疗 + 意外，建议补防癌险";
     }
+    var ciS = Math.round(incS * 3), termS = Math.round(loan * 0.6 + incS * 5);
+    var ciP = Math.round(incP * 3), termP = Math.round(loan * 0.4 + incP * 5);
     var rows = [
-      { who: "本人", med: "已有·社保", mil: "有 · 400 万报销", ci: Math.round(incS * 3), acc: Math.round(incS * 3), term: Math.round(loan * 0.6 + incS * 5), fee: BASE_FEE.self, note: "家庭支柱优先：定寿 → 重疾 → 医疗 → 意外" },
-      { who: "配偶", med: "已有·社保", mil: "有 · 400 万报销", ci: Math.round(incP * 3), acc: Math.round(incP * 3), term: Math.round(loan * 0.4 + incP * 5), fee: BASE_FEE.spouse, note: "与本人互为补充，寿险按收入/负债占比配置" },
+      { who: "本人", med: "已有·社保", mil: "有 · 400 万报销", ci: ciS, acc: ciS, term: termS, fee: adultEstFee(ciS, termS, BASE_FEE.self), note: "家庭支柱优先：定寿 → 重疾 → 医疗 → 意外" },
+      { who: "配偶", med: "已有·社保", mil: "有 · 400 万报销", ci: ciP, acc: ciP, term: termP, fee: adultEstFee(ciP, termP, BASE_FEE.spouse), note: "与本人互为补充，寿险按收入/负债占比配置" },
       { who: "子女", med: "已有·少儿医保", mil: "有 · 200~400 万报销", ci: 30, acc: 20, term: 0, fee: BASE_FEE.child, note: childNote },
-      { who: "母亲", med: "已有·社保/新农合", mil: "有 · 600 万（中老年版）", ci: 0, acc: 20, term: 0, fee: BASE_FEE.mom, note: parentNote(ageMom, "母亲") },
-      { who: "父亲", med: "已有·社保/新农合", mil: "有 · 600 万（中老年版）", ci: 0, acc: 20, term: 0, fee: BASE_FEE.dad, note: parentNote(ageDad, "父亲") }
+      { who: "母亲", med: "已有·社保/新农合", mil: "有 · 600 万（中老年版）", ci: 0, acc: 20, term: 0, fee: ageMom >= 60 ? 1890 : BASE_FEE.mom, note: parentNote(ageMom, "母亲") },
+      { who: "父亲", med: "已有·社保/新农合", mil: "有 · 600 万（中老年版）", ci: 0, acc: 20, term: 0, fee: ageDad >= 60 ? 1890 : BASE_FEE.dad, note: parentNote(ageDad, "父亲") }
     ];
     var html = "<thead><tr><th>被保险人</th><th>基本医疗</th><th>百万医疗险</th><th class=\"num\">重疾险</th><th class=\"num\">意外身故/伤残</th><th class=\"num\">疾病身故/定寿</th><th class=\"num\">总保额</th><th class=\"num\">年保费估算</th><th>配置要点</th></tr></thead><tbody>";
     var totalSum = 0, feeSum = 0;
@@ -1448,6 +1586,44 @@
     });
     document.getElementById("fp-products").innerHTML = fpHtml;
   }
+  on("fp-reset", function () {
+    var defs = {"fp-age-self":30,"fp-age-spouse":30,"fp-age-child":5,"fp-age-mom":55,"fp-age-dad":55,"fp-inc-self":15,"fp-inc-spouse":15,"fp-loan":100,"fp-budget":2};
+    Object.keys(defs).forEach(function (k) { var el = document.getElementById(k); if (el) el.value = defs[k]; });
+    fpUpdate();
+  });
+
+  /* 保险频道快捷锚点与文章分类筛选/搜索 */
+  document.querySelectorAll(".ins-subnav button[data-jump]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var target = document.getElementById(btn.getAttribute("data-jump"));
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+  var insCurCat = "all";
+  function insFilterArticles() {
+    var qEl = document.getElementById("ins-art-search");
+    var q = qEl ? qEl.value.trim().toLowerCase() : "";
+    var shown = 0;
+    document.querySelectorAll("#ins-art-grid .art-card").forEach(function (card) {
+      var catOk = insCurCat === "all" || card.getAttribute("data-cat") === insCurCat;
+      var txt = (card.textContent + " " + (card.getAttribute("data-kw") || "")).toLowerCase();
+      var qOk = !q || txt.indexOf(q) >= 0;
+      var vis = catOk && qOk;
+      card.style.display = vis ? "" : "none";
+      if (vis) shown++;
+    });
+    var empty = document.getElementById("ins-art-empty");
+    if (empty) empty.style.display = shown === 0 ? "block" : "none";
+  }
+  document.querySelectorAll(".art-pill[data-cat]").forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      insCurCat = pill.getAttribute("data-cat") || "all";
+      document.querySelectorAll(".art-pill[data-cat]").forEach(function (p) { p.classList.toggle("active", p === pill); });
+      insFilterArticles();
+    });
+  });
+  var insSearch = document.getElementById("ins-art-search");
+  if (insSearch) insSearch.addEventListener("input", insFilterArticles);
 
   /* ═══════ 教育金 ═══════ */
   on("ed-btn", function () {

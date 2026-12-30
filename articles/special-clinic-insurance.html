@@ -141,17 +141,23 @@
     font-size: 12.5px; color: var(--muted); line-height: 1.75;
   }
   .cta-band {
-    margin-top: 30px; padding: 18px 20px; border-radius: 10px;
-    background: var(--brand-soft); border: 1px solid var(--line);
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    margin-top: 30px; padding: 20px 22px; border-radius: 11px;
+    background: var(--brand-soft); border: 1px solid var(--line-strong); border-left: 4px solid var(--gold);
+    display: grid; gap: 14px;
   }
-  .cta-band .txt { font-size: 14px; color: var(--ink); }
+  .cta-band .cta-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .cta-band .txt { font-size: 14.5px; color: var(--ink); line-height: 1.65; }
+  .cta-band .txt small { display: block; font-size: 12.5px; color: var(--ink-2); margin-top: 3px; }
+  .cta-band .cta-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .cta-band .btn {
-    display: inline-block; padding: 8px 16px; border-radius: 7px;
-    background: var(--brand); color: var(--bg); font-size: 13.5px; font-weight: 700;
-    text-decoration: none; white-space: nowrap;
+    display: inline-block; padding: 8px 15px; border-radius: 7px; border: 1px solid var(--brand);
+    background: var(--brand); color: var(--bg); font-size: 13px; font-weight: 700;
+    text-decoration: none; white-space: nowrap; cursor: pointer; font-family: inherit;
   }
-  .cta-band .btn:hover { filter: brightness(1.08); text-decoration: none; }
+  .cta-band .btn.gold { background: var(--gold); border-color: var(--gold); color: #fff; }
+  .cta-band .btn.outline { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+  .cta-band .btn:hover { filter: brightness(1.07); text-decoration: none; }
+  .cta-band .cta-foot { font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line-strong); padding-top: 10px; line-height: 1.6; }
   .more-box { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
   .more-box h3 { margin: 0 0 10px; font-size: 15px; color: var(--ink); }
   .more-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
@@ -263,8 +269,18 @@
         <div class="refs"><p>本文参考公开资料与判例：</p>
           <p>1. 国家发改委等部门《推进医疗服务价格改革的意见》（人民网健康）；2. 北京市卫健委公立医院特需医疗规范；3. 《中国卫生健康统计年鉴》财政拨款占比及《中国医院院长》调研；4. 新浪财经《哈尔滨法院特需病房拆账赔付判例》；5. 知险案析《河北（2024）冀10民终二审判例》；6. 每日经济新闻 DRG 与医疗险调研；7. 《中华人民共和国保险法》第二十四条。</p></div>
     <div class="cta-band">
-      <div class="txt">顺手盘点全家保障缺口与年度固定保费？打开免费本地计算工具测算。</div>
-      <a class="btn" href="../#/insurance">打开家庭保障智能规划器 →</a>
+      <div class="cta-top">
+        <div class="txt">
+          <strong>免费领《12 大拒赔暗坑自查图》&amp; 在线算清全家保额缺口</strong>
+          <small>微信搜公众号<strong>「梅森li」</strong>回复 <strong>排雷</strong>（家庭保单/车险自查包）或 <strong>续保</strong>（4S店报价对比图与产保比看板）</small>
+        </div>
+        <div class="cta-btns">
+          <button type="button" class="btn gold" data-copy-kw="排雷">复制「排雷」领自查包</button>
+          <button type="button" class="btn outline" data-copy-kw="续保">复制「续保」看同行工具</button>
+          <a class="btn" href="../#/insurance">打开家庭保障规划器 →</a>
+        </div>
+      </div>
+      <div class="cta-foot">9 年主机厂车险风控 · 国家中级保险经济师整理｜纯中立条款科普与本地算账效率工具，不卖保单、不收留资骚扰。</div>
     </div>
     <div class="more-box">
       <h3>更多保险与车险实务文章</h3>
@@ -295,6 +311,22 @@
     }
     boxes.forEach(function (b) { b.addEventListener("change", sync); });
     sync();
+  });
+  document.querySelectorAll("[data-copy-kw]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var kw = btn.getAttribute("data-copy-kw") || "";
+      var orig = btn.getAttribute("data-orig-label") || btn.textContent;
+      btn.setAttribute("data-orig-label", orig);
+      function done() {
+        btn.textContent = "已复制「" + kw + "」→ 微信搜「梅森li」发送";
+        setTimeout(function () { btn.textContent = orig; }, 2600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(kw).then(done, function () { window.prompt("请复制关键词到微信搜公众号「梅森li」发送：", kw); });
+      } else {
+        window.prompt("请复制关键词到微信搜公众号「梅森li」发送：", kw);
+      }
+    });
   });
 </script>
 </body>
